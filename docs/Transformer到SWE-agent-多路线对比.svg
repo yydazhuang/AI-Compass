@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cx-svg" style="--cr0:#067f70;--cr1:#395fd1;--cr2:#ca5b17" width="1827" height="827" viewBox="0 0 1827 827">
+ <title>Transformer 到 SWE-agent · 多路线对比</title>
+ <desc>实线为采用或演进，虚线为评测或对读。分叉、汇合按箭头方向标注。悬停字母可高亮路线。</desc><style>
+.cx-svg{--cx-bg:#fff;--cx-text:#162b35;--cx-secondary:#57707c;--cx-border:#86a2ac;--cx-letter:#fff;--cx-cap:#133d40;font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;user-select:none}
+.cx-svg text{pointer-events:none}
+.cx-fork{color:#804407}.cx-fork rect{fill:#ffe7bf;stroke:#efc588;stroke-width:.6}
+.cx-merge{color:#3d409c}.cx-merge rect{fill:#e5e5ff;stroke:#b9bcea;stroke-width:.6}
+.cx-junction rect{pointer-events:all}
+.cx-node:hover .cx-junction rect{stroke:currentColor;stroke-width:1.2}
+.cx-stroke{fill:none;stroke:var(--route);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke-width .12s}
+.cx-dash .cx-stroke{stroke-dasharray:5 5}
+.cx-hit{cursor:pointer}
+.cx-node{color:var(--cx-text)}
+.cx-box{fill:var(--cx-bg);stroke:var(--cx-border);stroke-width:1.35}
+.cx-unique .cx-box{stroke:var(--route);fill:color-mix(in srgb,var(--route) 4%,var(--cx-bg))}
+.cx-node .cx-date{font-family:Consolas,ui-monospace,monospace;fill:var(--cx-secondary)}
+.cx-node .cx-sub{fill:var(--cx-secondary)}
+.cx-node .cx-name{letter-spacing:-.17px;fill:var(--cx-text)}
+.cx-terminus .cx-box{fill:var(--cx-cap);stroke:var(--cx-cap)}
+.cx-terminus .cx-name{fill:#fff}
+.cx-terminus .cx-sub,.cx-terminus .cx-date{fill:#d3edeb}
+.cx-terminus circle{stroke:#ffffff99;stroke-width:.9}
+.cx-part{transition:opacity .14s}
+.cx-dot:hover circle{stroke:var(--cx-text);stroke-width:1.5}
+.cx-node:focus-visible{outline:none}
+.cx-node:is(:hover,:focus-visible) .cx-box{stroke:var(--cx-text);stroke-width:2.2}
+.cx-dim{opacity:.15}
+.cx-line.cx-hot .cx-stroke{stroke-width:4.2}
+.cx-node.cx-hot:not(.cx-terminus) .cx-box{stroke:var(--focus-color,var(--route));stroke-width:2}
+.cx-node.cx-unique.cx-hot .cx-box{stroke:var(--route)}
+@media(prefers-reduced-motion:reduce){.cx-part,.cx-stroke{transition:none}}
+.cx-svg:has(.cx-hit[data-routes="0 1 2"]:hover):not(:has(.cx-dot:hover)) .cx-part:not([data-routes~="0"],[data-routes~="1"],[data-routes~="2"]){opacity:.13}.cx-svg:has(.cx-hit[data-routes="0 1 2"]:hover):not(:has(.cx-dot:hover)) .cx-line:is([data-routes~="0"],[data-routes~="1"],[data-routes~="2"]) .cx-stroke{stroke-width:4.4}.cx-svg:has(.cx-hit[data-routes="0 2"]:hover):not(:has(.cx-dot:hover)) .cx-part:not([data-routes~="0"],[data-routes~="2"]){opacity:.13}.cx-svg:has(.cx-hit[data-routes="0 2"]:hover):not(:has(.cx-dot:hover)) .cx-line:is([data-routes~="0"],[data-routes~="2"]) .cx-stroke{stroke-width:4.4}.cx-svg:has(.cx-hit[data-routes="0"]:hover) .cx-part:not([data-routes~="0"]){opacity:.13}.cx-svg:has(.cx-hit[data-routes="0"]:hover) .cx-line:is([data-routes~="0"]) .cx-stroke{stroke-width:4.4}.cx-svg:has(.cx-hit[data-routes="0 1"]:hover):not(:has(.cx-dot:hover)) .cx-part:not([data-routes~="0"],[data-routes~="1"]){opacity:.13}.cx-svg:has(.cx-hit[data-routes="0 1"]:hover):not(:has(.cx-dot:hover)) .cx-line:is([data-routes~="0"],[data-routes~="1"]) .cx-stroke{stroke-width:4.4}.cx-svg:has(.cx-hit[data-routes="1"]:hover) .cx-part:not([data-routes~="1"]){opacity:.13}.cx-svg:has(.cx-hit[data-routes="1"]:hover) .cx-line:is([data-routes~="1"]) .cx-stroke{stroke-width:4.4}.cx-svg:has(.cx-hit[data-routes="2"]:hover) .cx-part:not([data-routes~="2"]){opacity:.13}.cx-svg:has(.cx-hit[data-routes="2"]:hover) .cx-line:is([data-routes~="2"]) .cx-stroke{stroke-width:4.4}</style>
+ <rect width="100%" height="100%" fill="#fff"/>
+ <text x="47" y="54" font-size="31" font-weight="680" fill="#18303a">Transformer 到 SWE-agent · 多路线对比</text>
+ <text x="47" y="92" font-size="16" fill="#536975">实线为采用或演进，虚线为评测或对读。分叉、汇合按箭头方向标注。悬停字母可高亮路线。</text>
+ <text x="1781" y="50" text-anchor="end" font-size="20" font-weight="670" fill="#057967">AI Compass</text>
+ <text x="1781" y="89" text-anchor="end" font-size="16" fill="#526875">3 条路线　·　11 个节点　·　6 个共用节点　·　2 处分叉　·　2 处汇合</text>
+ <rect x="40" y="120" width="1747" height="470" rx="17" fill="#f6f9fa" stroke="#e0e9e8"/>
+ <g transform="translate(40 120)"><defs><marker id="lineageSheetEnd0" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path fill="var(--cr0)" d="M0 .8 9.7 5 0 9.2 2 5Z"/></marker><marker id="lineageSheetEnd1" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path fill="var(--cr1)" d="M0 .8 9.7 5 0 9.2 2 5Z"/></marker><marker id="lineageSheetEnd2" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path fill="var(--cr2)" d="M0 .8 9.7 5 0 9.2 2 5Z"/></marker></defs><g class="cx-line cx-part cx-hit" data-routes="0" data-route-index="0" data-track="0" style="--route:var(--cr0)" aria-label="A · Transformer → GPT · 采用">
+    <title>A · Transformer → GPT · 采用　保留解码器和因果掩码，改用通用文本做自回归预训练。</title>
+    <path class="cx-stroke" d="M210 235C245.25 235 245.25 298.5 280.5 298.5" marker-end="url(#lineageSheetEnd0)"/>
+    <path d="M210 235C245.25 235 245.25 298.5 280.5 298.5" fill="none" stroke="transparent" stroke-width="9" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="2" data-route-index="2" data-track="1" style="--route:var(--cr2)" aria-label="C · Transformer → GPT · 采用">
+    <title>C · Transformer → GPT · 采用　保留解码器和因果掩码，改用通用文本做自回归预训练。</title>
+    <path class="cx-stroke" d="M210 259C245.25 259 245.25 322.5 280.5 322.5" marker-end="url(#lineageSheetEnd2)"/>
+    <path d="M210 259C245.25 259 245.25 322.5 280.5 322.5" fill="none" stroke="transparent" stroke-width="9" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="0" data-route-index="0" data-track="2" style="--route:var(--cr0)" aria-label="A · GPT → GPT-2 · 演进">
+    <title>A · GPT → GPT-2 · 演进　扩大自回归预训练，检验同一模型的零样本任务迁移。</title>
+    <path class="cx-stroke" d="M461 298.5C496.25 298.5 496.25 298.5 531.5 298.5" marker-end="url(#lineageSheetEnd0)"/>
+    <path d="M461 298.5C496.25 298.5 496.25 298.5 531.5 298.5" fill="none" stroke="transparent" stroke-width="9" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="2" data-route-index="2" data-track="3" style="--route:var(--cr2)" aria-label="C · GPT → GPT-2 · 演进">
+    <title>C · GPT → GPT-2 · 演进　扩大自回归预训练，检验同一模型的零样本任务迁移。</title>
+    <path class="cx-stroke" d="M461 322.5C496.25 322.5 496.25 322.5 531.5 322.5" marker-end="url(#lineageSheetEnd2)"/>
+    <path d="M461 322.5C496.25 322.5 496.25 322.5 531.5 322.5" fill="none" stroke="transparent" stroke-width="9" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="0" data-route-index="0" data-track="4" style="--route:var(--cr0)" aria-label="A · GPT-2 → GPT-3 · 演进">
+    <title>A · GPT-2 → GPT-3 · 演进　扩大生成式预训练，在提示中加入少量任务示例。</title>
+    <path class="cx-stroke" d="M712 298.5C747.25 298.5 747.25 298.5 782.5 298.5" marker-end="url(#lineageSheetEnd0)"/>
+    <path d="M712 298.5C747.25 298.5 747.25 298.5 782.5 298.5" fill="none" stroke="transparent" stroke-width="9" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="2" data-route-index="2" data-track="5" style="--route:var(--cr2)" aria-label="C · GPT-2 → GPT-3 · 演进">
+    <title>C · GPT-2 → GPT-3 · 演进　扩大生成式预训练，在提示中加入少量任务示例。</title>
+    <path class="cx-stroke" d="M712 322.5C747.25 322.5 747.25 322.5 782.5 322.5" marker-end="url(#lineageSheetEnd2)"/>
+    <path d="M712 322.5C747.25 322.5 747.25 322.5 782.5 322.5" fill="none" stroke="transparent" stroke-width="9" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="0" data-route-index="0" data-track="6" style="--route:var(--cr0)" aria-label="A · GPT-3 → 思维链 CoT · 采用">
+    <title>A · GPT-3 → 思维链 CoT · 采用　在少样本示范里写出中间推导，观察多步问题的表现。</title>
+    <path class="cx-stroke" d="M963 298.5C998.25 298.5 998.25 235 1033.5 235" marker-end="url(#lineageSheetEnd0)"/>
+    <path d="M963 298.5C998.25 298.5 998.25 235 1033.5 235" fill="none" stroke="transparent" stroke-width="16" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="0" data-route-index="0" data-track="7" style="--route:var(--cr0)" aria-label="A · 思维链 CoT → ReAct · 演进">
+    <title>A · 思维链 CoT → ReAct · 演进　在中间推理步骤之间插入外部行动，并让观察结果影响下一步。</title>
+    <path class="cx-stroke" d="M1214 235C1249.25 235 1249.25 171.5 1284.5 171.5" marker-end="url(#lineageSheetEnd0)"/>
+    <path d="M1214 235C1249.25 235 1249.25 171.5 1284.5 171.5" fill="none" stroke="transparent" stroke-width="16" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="0" data-route-index="0" data-track="8" style="--route:var(--cr0)" aria-label="A · ReAct → SWE-agent · 采用">
+    <title>A · ReAct → SWE-agent · 采用　在代码仓库里交替推理、执行命令、读取结果，并设计专用编辑界面。</title>
+    <path class="cx-stroke" d="M1465 171.5C1500.25 171.5 1500.25 235 1535.5 235" marker-end="url(#lineageSheetEnd0)"/>
+    <path d="M1465 171.5C1500.25 171.5 1500.25 235 1535.5 235" fill="none" stroke="transparent" stroke-width="9" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="1" data-route-index="1" data-track="9" style="--route:var(--cr1)" aria-label="B · ReAct → SWE-agent · 采用">
+    <title>B · ReAct → SWE-agent · 采用　在代码仓库里交替推理、执行命令、读取结果，并设计专用编辑界面。</title>
+    <path class="cx-stroke" d="M1465 147.5C1500.25 147.5 1500.25 211 1535.5 211" marker-end="url(#lineageSheetEnd1)"/>
+    <path d="M1465 147.5C1500.25 147.5 1500.25 211 1535.5 211" fill="none" stroke="transparent" stroke-width="9" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="1" data-route-index="1" data-track="10" style="--route:var(--cr1)" aria-label="B · Transformer → BERT · 采用">
+    <title>B · Transformer → BERT · 采用　以双向 Transformer 编码器学习上下文表示。</title>
+    <path class="cx-stroke" d="M210 211C246.5 211 246.5 84 283 84L460 84C495.75 84 495.75 84 531.5 84" marker-end="url(#lineageSheetEnd1)"/>
+    <path d="M210 211C246.5 211 246.5 84 283 84L460 84C495.75 84 495.75 84 531.5 84" fill="none" stroke="transparent" stroke-width="16" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit" data-routes="1" data-route-index="1" data-track="11" style="--route:var(--cr1)" aria-label="B · BERT → RAG · 采用">
+    <title>B · BERT → RAG · 采用　原始 RAG 的稠密检索组件使用基于 BERT 的问题与文档编码器。</title>
+    <path class="cx-stroke" d="M712 84C747.25 84 747.25 84 782.5 84" marker-end="url(#lineageSheetEnd1)"/>
+    <path d="M712 84C747.25 84 747.25 84 782.5 84" fill="none" stroke="transparent" stroke-width="16" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit cx-dash" data-routes="1" data-route-index="1" data-track="12" style="--route:var(--cr1)" aria-label="B · RAG → ReAct · 对读">
+    <title>B · RAG → ReAct · 对读　RAG 提供检索证据，ReAct 还要决定何时行动及怎样利用返回结果。</title>
+    <path class="cx-stroke" d="M963 84C999.5 84 999.5 84 1036 84L1213 84C1248.75 84 1248.75 147.5 1284.5 147.5" marker-end="url(#lineageSheetEnd1)"/>
+    <path d="M963 84C999.5 84 999.5 84 1036 84L1213 84C1248.75 84 1248.75 147.5 1284.5 147.5" fill="none" stroke="transparent" stroke-width="16" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit cx-dash" data-routes="2" data-route-index="2" data-track="13" style="--route:var(--cr2)" aria-label="C · GPT-3 → HumanEval · 对读">
+    <title>C · GPT-3 → HumanEval · 对读　代码模型的能力从文本续写扩展到用单元测试判定函数行为。</title>
+    <path class="cx-stroke" d="M963 322.5C998.25 322.5 998.25 386 1033.5 386" marker-end="url(#lineageSheetEnd2)"/>
+    <path d="M963 322.5C998.25 322.5 998.25 386 1033.5 386" fill="none" stroke="transparent" stroke-width="16" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit cx-dash" data-routes="2" data-route-index="2" data-track="14" style="--route:var(--cr2)" aria-label="C · HumanEval → SWE-bench · 对读">
+    <title>C · HumanEval → SWE-bench · 对读　从补全一个函数转向理解真实仓库并提交跨文件修复。</title>
+    <path class="cx-stroke" d="M1214 386C1249.25 386 1249.25 386 1284.5 386" marker-end="url(#lineageSheetEnd2)"/>
+    <path d="M1214 386C1249.25 386 1249.25 386 1284.5 386" fill="none" stroke="transparent" stroke-width="16" pointer-events="stroke"/>
+   </g><g class="cx-line cx-part cx-hit cx-dash" data-routes="2" data-route-index="2" data-track="15" style="--route:var(--cr2)" aria-label="C · SWE-bench → SWE-agent · 评测">
+    <title>C · SWE-bench → SWE-agent · 评测　SWE-bench 提供仓库任务与测试，SWE-agent 提交补丁接受评分。</title>
+    <path class="cx-stroke" d="M1465 386C1500.25 386 1500.25 259 1535.5 259" marker-end="url(#lineageSheetEnd2)"/>
+    <path d="M1465 386C1500.25 386 1500.25 259 1535.5 259" fill="none" stroke="transparent" stroke-width="16" pointer-events="stroke"/>
+   </g><g class="cx-node cx-part cx-hit cx-terminus" data-cnode="tr" data-junction="fork" aria-haspopup="dialog" data-routes="0 1 2" style="--route:var(--cr0)" transform="translate(32 183)" aria-label="Transformer，2017，起点，分叉点，路线 A、B、C" >
+    <title>Transformer，2017，起点，分叉点，路线 A、B、C　循环网络按顺序读句子，训练难并行。相距很远的两个词还要经过多步传递才能交换信息。 用多头自注意力让每个位置直接读取相关位置，再加入位置信息。训练时可以并行处理多个词元，缩短远距离信息的传递路径。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2017</text><g class="cx-dot cx-part cx-hit" data-routes="0" data-route-index="0" transform="translate(111 19)" style="--route:var(--cr0)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">A</text>
+       </g><g class="cx-dot cx-part cx-hit" data-routes="1" data-route-index="1" transform="translate(134 19)" style="--route:var(--cr1)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">B</text>
+       </g><g class="cx-dot cx-part cx-hit" data-routes="2" data-route-index="2" transform="translate(157 19)" style="--route:var(--cr2)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">C</text>
+       </g><text x="12" class="cx-name" y="51" font-size="17" font-weight="650">Transformer</text><g class="cx-junction cx-fork" data-joint-role="fork" transform="translate(11 72)">
+   <rect rx="5" width="104" height="25"/>
+   <path transform="translate(6 5.5)" d="M1 7h4c4 0 3-5 7-5h2M5 7c4 0 3 5 7 5h2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><text x="24" y="16.6" font-weight="650" font-size="13" text-anchor="start" fill="currentColor">分叉点</text>
+   </g></g><g class="cx-node cx-part cx-hit cx-shared" data-cnode="gpt"  data-routes="0 2" style="--route:var(--cr0)" transform="translate(283 258.5)" aria-label="GPT，2018，共用节点，路线 A、C" >
+    <title>GPT，2018，共用节点，路线 A、C　文本很多，但问答、分类、推断等任务各自的标注样本有限。如何让不同任务共享语言知识？ 保留 Transformer 的解码器结构，先在未标注文本上预测下一个词元，再用少量任务数据微调，让一套预训练参数服务多种任务。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2018</text><g class="cx-dot cx-part cx-hit" data-routes="0" data-route-index="0" transform="translate(134 19)" style="--route:var(--cr0)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">A</text>
+       </g><g class="cx-dot cx-part cx-hit" data-routes="2" data-route-index="2" transform="translate(157 19)" style="--route:var(--cr2)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">C</text>
+       </g><text x="12" class="cx-name" y="56" font-size="17" font-weight="650">GPT</text><text x="12" class="cx-sub" y="94" font-size="13.5">生成式预训练</text></g><g class="cx-node cx-part cx-hit cx-unique" data-cnode="bert"  data-routes="1" style="--route:var(--cr1)" transform="translate(534 32)" aria-label="BERT，2018，，路线 B" >
+    <title>BERT，2018，，路线 B　只根据左侧文字预测下一个词时，难以同时利用空白两侧的语义。 随机遮住一部分词元，让双向 Transformer 编码器结合左右上下文恢复它们。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2018</text><g class="cx-dot cx-part cx-hit" data-routes="1" data-route-index="1" transform="translate(157 19)" style="--route:var(--cr1)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">B</text>
+       </g><text x="12" class="cx-name" y="56" font-size="17" font-weight="650">BERT</text><text x="12" class="cx-sub" y="94" font-size="13.5">双向预训练</text></g><g class="cx-node cx-part cx-hit cx-shared" data-cnode="gpt2"  data-routes="0 2" style="--route:var(--cr0)" transform="translate(534 258.5)" aria-label="GPT-2，2019，共用节点，路线 A、C" >
+    <title>GPT-2，2019，共用节点，路线 A、C　如果每换一个任务都要再准备标签和微调模型，部署新任务仍然很慢。 扩大模型和训练语料，把摘要、翻译等任务写成自然的文本前缀，检验只靠续写能否在部分新任务上实现零样本迁移。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2019</text><g class="cx-dot cx-part cx-hit" data-routes="0" data-route-index="0" transform="translate(134 19)" style="--route:var(--cr0)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">A</text>
+       </g><g class="cx-dot cx-part cx-hit" data-routes="2" data-route-index="2" transform="translate(157 19)" style="--route:var(--cr2)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">C</text>
+       </g><text x="12" class="cx-name" y="56" font-size="17" font-weight="650">GPT-2</text><text x="12" class="cx-sub" y="94" font-size="13.5">零样本迁移</text></g><g class="cx-node cx-part cx-hit cx-unique" data-cnode="rag"  data-routes="1" style="--route:var(--cr1)" transform="translate(785 32)" aria-label="RAG，2020，，路线 B" >
+    <title>RAG，2020，，路线 B　知识全部存在参数里时，更新事实成本高，回答也很难追溯出处。 先从外部文档索引检索相关段落，再让生成器结合问题和证据组织答案。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2020</text><g class="cx-dot cx-part cx-hit" data-routes="1" data-route-index="1" transform="translate(157 19)" style="--route:var(--cr1)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">B</text>
+       </g><text x="12" class="cx-name" y="56" font-size="17" font-weight="650">RAG</text><text x="12" class="cx-sub" y="94" font-size="13.5">检索增强</text></g><g class="cx-node cx-part cx-hit cx-shared" data-cnode="gpt3" data-junction="fork" aria-haspopup="dialog" data-routes="0 2" style="--route:var(--cr0)" transform="translate(785 258.5)" aria-label="GPT-3，2020，分叉点，路线 A、C" >
+    <title>GPT-3，2020，分叉点，路线 A、C　零样本提示未必能说清题意和输出格式，能否只给几个例子，便让模型适应新任务？ 在同一段提示里放入任务说明、少量输入输出示例和待答问题。模型通过上下文学习完成任务，推理时无需更新权重。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2020</text><g class="cx-dot cx-part cx-hit" data-routes="0" data-route-index="0" transform="translate(134 19)" style="--route:var(--cr0)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">A</text>
+       </g><g class="cx-dot cx-part cx-hit" data-routes="2" data-route-index="2" transform="translate(157 19)" style="--route:var(--cr2)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">C</text>
+       </g><text x="12" class="cx-name" y="51" font-size="17" font-weight="650">GPT-3</text><g class="cx-junction cx-fork" data-joint-role="fork" transform="translate(11 72)">
+   <rect rx="5" width="104" height="25"/>
+   <path transform="translate(6 5.5)" d="M1 7h4c4 0 3-5 7-5h2M5 7c4 0 3 5 7 5h2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><text x="24" y="16.6" font-weight="650" font-size="13" text-anchor="start" fill="currentColor">分叉点</text>
+   </g></g><g class="cx-node cx-part cx-hit cx-unique" data-cnode="humaneval"  data-routes="2" style="--route:var(--cr2)" transform="translate(1036 334)" aria-label="HumanEval，2021，，路线 C" >
+    <title>HumanEval，2021，，路线 C　功能相同的程序可能写法完全不同，只比较生成文本与参考代码容易误判。 让模型补全函数并运行单元测试，用 pass@k 衡量多次采样中至少一份通过的概率。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2021</text><g class="cx-dot cx-part cx-hit" data-routes="2" data-route-index="2" transform="translate(157 19)" style="--route:var(--cr2)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">C</text>
+       </g><text x="12" class="cx-name" y="56" font-size="17" font-weight="650">HumanEval</text><text x="12" class="cx-sub" y="94" font-size="13.5">执行判分</text></g><g class="cx-node cx-part cx-hit cx-unique" data-cnode="cot"  data-routes="0" style="--route:var(--cr0)" transform="translate(1036 183)" aria-label="思维链 CoT，2022，，路线 A" >
+    <title>思维链 CoT，2022，，路线 A　普通少样本示例只给出问题和答案。遇到要先算中间量的题，模型容易直接猜结论。 在少量示例中加入中间推导，示范如何分解多步问题。论文在部分大模型的算术、常识和符号任务上观察到改善。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2022</text><g class="cx-dot cx-part cx-hit" data-routes="0" data-route-index="0" transform="translate(157 19)" style="--route:var(--cr0)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">A</text>
+       </g><text x="12" class="cx-name" y="56" font-size="17" font-weight="650">思维链 CoT</text><text x="12" class="cx-sub" y="94" font-size="13.5">中间推导</text></g><g class="cx-node cx-part cx-hit cx-shared" data-cnode="react" data-junction="merge" aria-haspopup="dialog" data-routes="0 1" style="--route:var(--cr0)" transform="translate(1287 107.5)" aria-label="ReAct，2022，汇合点，路线 A、B" >
+    <title>ReAct，2022，汇合点，路线 A、B　只在提示里推导时，模型缺少新证据来纠正错误。单独调用工具又难以根据结果调整计划。 把中间推理、外部行动和环境观察交替组织起来。模型可以先检索或执行命令，再用新证据决定下一步。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2022</text><g class="cx-dot cx-part cx-hit" data-routes="0" data-route-index="0" transform="translate(134 19)" style="--route:var(--cr0)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">A</text>
+       </g><g class="cx-dot cx-part cx-hit" data-routes="1" data-route-index="1" transform="translate(157 19)" style="--route:var(--cr1)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">B</text>
+       </g><text x="12" class="cx-name" y="51" font-size="17" font-weight="650">ReAct</text><g class="cx-junction cx-merge" data-joint-role="merge" transform="translate(11 72)">
+   <rect rx="5" width="104" height="25"/>
+   <path transform="translate(6 5.5)" d="M1 2h2c4 0 3 5 8 5h3M1 12h2c4 0 3-5 8-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><text x="24" y="16.6" font-weight="650" font-size="13" text-anchor="start" fill="currentColor">汇合点</text>
+   </g></g><g class="cx-node cx-part cx-hit cx-unique" data-cnode="swe"  data-routes="2" style="--route:var(--cr2)" transform="translate(1287 334)" aria-label="SWE-bench，2023，，路线 C" >
+    <title>SWE-bench，2023，，路线 C　写对一个函数无法说明系统能读懂大型代码库、定位错误并避免引入回归。 将真实 GitHub 问题和对应仓库版本配对，要求提交补丁。用测试检查原问题是否修复、既有功能是否仍然正常。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2023</text><g class="cx-dot cx-part cx-hit" data-routes="2" data-route-index="2" transform="translate(157 19)" style="--route:var(--cr2)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">C</text>
+       </g><text x="12" class="cx-name" y="56" font-size="17" font-weight="650">SWE-bench</text><text x="12" class="cx-sub" y="94" font-size="13.5">仓库级评测</text></g><g class="cx-node cx-part cx-hit cx-terminus" data-cnode="sweagent" data-junction="merge" aria-haspopup="dialog" data-routes="0 1 2" style="--route:var(--cr0)" transform="translate(1538 183)" aria-label="SWE-agent，2024，终点，汇合点，路线 A、B、C" >
+    <title>SWE-agent，2024，终点，汇合点，路线 A、B、C　真实缺陷可能跨越多个文件。通用命令行常返回大量无关文本，智能体容易丢失位置或改错代码。 为智能体设计搜索、按行阅读、编辑和检查工具。它反复执行操作、读取反馈、修正补丁，再用 SWE-bench 等基准检验结果。</title>
+    <rect class="cx-box" width="177" height="104" rx="12"/>
+    <text class="cx-date" x="12" y="23" font-size="14">2024</text><g class="cx-dot cx-part cx-hit" data-routes="0" data-route-index="0" transform="translate(111 19)" style="--route:var(--cr0)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">A</text>
+       </g><g class="cx-dot cx-part cx-hit" data-routes="1" data-route-index="1" transform="translate(134 19)" style="--route:var(--cr1)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">B</text>
+       </g><g class="cx-dot cx-part cx-hit" data-routes="2" data-route-index="2" transform="translate(157 19)" style="--route:var(--cr2)">
+        <circle r="9.5" fill="var(--route)"/>
+        <text text-anchor="middle" y="3.5" font-size="11.7" font-weight="700" fill="var(--cx-letter)">C</text>
+       </g><text x="12" class="cx-name" y="51" font-size="17" font-weight="650">SWE-agent</text><g class="cx-junction cx-merge" data-joint-role="merge" transform="translate(11 72)">
+   <rect rx="5" width="104" height="25"/>
+   <path transform="translate(6 5.5)" d="M1 2h2c4 0 3 5 8 5h3M1 12h2c4 0 3-5 8-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><text x="24" y="16.6" font-weight="650" font-size="13" text-anchor="start" fill="currentColor">汇合点</text>
+   </g></g></g>
+ <g class="cx-hit cx-part" data-routes="0" transform="translate(44 657)">
+     <rect x="0" y="-22" width="1739" height="43" rx="9" fill="#067f70" fill-opacity=".06"/>
+     <rect x="12" y="-14" width="28" height="28" rx="7" fill="#067f70"/>
+     <text x="26" y="6" text-anchor="middle" font-weight="700" font-size="17" fill="white">A</text>
+     <text x="54" y="6" fill="#213a45" font-size="17" font-weight="530">Transformer  →  GPT  →  GPT-2  →  GPT-3  →  思维链 CoT  →  ReAct  →  SWE-agent</text>
+     <text x="1723" y="6" font-size="15" text-anchor="end" fill="#067f70">6 步</text></g><g class="cx-hit cx-part" data-routes="1" transform="translate(44 706)">
+     <rect x="0" y="-22" width="1739" height="43" rx="9" fill="#395fd1" fill-opacity=".06"/>
+     <rect x="12" y="-14" width="28" height="28" rx="7" fill="#395fd1"/>
+     <text x="26" y="6" text-anchor="middle" font-weight="700" font-size="17" fill="white">B</text>
+     <text x="54" y="6" fill="#213a45" font-size="17" font-weight="530">Transformer  →  BERT  →  RAG  →  ReAct  →  SWE-agent</text>
+     <text x="1723" y="6" font-size="15" text-anchor="end" fill="#395fd1">4 步</text></g><g class="cx-hit cx-part" data-routes="2" transform="translate(44 755)">
+     <rect x="0" y="-22" width="1739" height="43" rx="9" fill="#ca5b17" fill-opacity=".06"/>
+     <rect x="12" y="-14" width="28" height="28" rx="7" fill="#ca5b17"/>
+     <text x="26" y="6" text-anchor="middle" font-weight="700" font-size="17" fill="white">C</text>
+     <text x="54" y="6" fill="#213a45" font-size="17" font-weight="530">Transformer  →  GPT  →  GPT-2  →  GPT-3  →  HumanEval  →  SWE-bench  →  SWE-agent</text>
+     <text x="1723" y="6" font-size="15" text-anchor="end" fill="#ca5b17">6 步</text></g></svg>

@@ -1,0 +1,113 @@
+/* Shared route diagram and entry controls */
+#comparison{--cr0:#067f70;--cr1:#395fd1;--cr2:#ca5b17;--cr3:#9250b6;--cr4:#b5396a;--cr5:#267a99;--cx-letter:#fff}
+.dark #comparison{--cr0:#51dac0;--cr1:#91b0ff;--cr2:#ffad70;--cr3:#cf9af7;--cr4:#ff8db7;--cr5:#66d5f5;--cx-letter:#102228}
+.dark #comparison .cx-svg{--cx-bg:#1b2b32;--cx-text:#eff6f9;--cx-secondary:#bfd1d6;--cx-border:#75929e;--cx-letter:#102228;--cx-cap:#16545b}
+#comparison .cx-svg{display:block;flex:none;overflow:visible}
+#comparison .cx-node:focus-visible .cx-box{stroke:var(--green);stroke-width:3}
+.cx-toggle,#cxLegend,.cx-actions,.cx-key,.cx-key span,#cxReadout,.cx-letters,.cx-chain,.pick-status,.pick-tools{display:flex;align-items:center}
+.cx-toggle{padding:3px;gap:3px;border-radius:10px;border:1px solid var(--edge);background:var(--clear)}
+.cx-toggle button{white-space:nowrap;color:var(--soft);font-size:13px;padding:0 10px;height:33px;border-radius:7px;gap:6px}
+.cx-toggle .ic{width:16px;height:16px}
+.cx-toggle button[aria-pressed=true]{color:var(--green);background:var(--paper);box-shadow:0 1px 5px #0f28351f;font-weight:650}
+.cx-toggle button:hover{color:var(--green)}
+#journeySummary .variant{height:34px;margin-left:auto}
+#journeySummary .variant select{background:var(--paper)}
+#journeySummary:has(.variant) .j-description{flex:1 1 250px;max-width:410px;text-align:right}
+#journeySummary:has(.cx-actions){margin-top:14px}
+.cx-actions{gap:7px}
+.cx-actions .control{height:31px;font-size:12px;white-space:nowrap;gap:5px;padding:0 10px}
+.cx-actions .ic{height:14px;width:14px}
+#cxLegend{padding:12px 18px 6px;gap:8px;flex-wrap:wrap}
+#cxLegend button{height:36px;line-height:1.3;font-size:13px;border-radius:9px;white-space:nowrap;padding:0 11px;gap:8px;background:var(--paper);border:1px solid var(--edge)}
+#cxLegend .cx-all{color:var(--soft);min-width:55px}
+#cxLegend .cx-all[aria-pressed=true]{background:var(--mint);color:var(--green);border-color:color-mix(in srgb,var(--green) 27%,transparent);font-weight:650}
+#cxLegend .cx-chip{border-color:color-mix(in srgb,var(--route) 28%,var(--paper));color:var(--text)}
+#cxLegend .cx-chip strong{font-weight:550}
+#cxLegend .cx-chip small{font-size:12px;color:var(--soft)}
+.cx-chip b,.cx-letter{display:inline-grid;place-items:center;height:21px;width:21px;flex:none;background:var(--route);color:var(--cx-letter);border-radius:6px;font:700 13px var(--mono)}
+#cxLegend .cx-chip.cx-hot{border-color:var(--route);color:var(--route);background:color-mix(in srgb,var(--route) 8%,var(--paper))}
+#cxLegend .cx-chip[aria-pressed=true]{box-shadow:0 0 0 1px var(--route) inset}
+#cxLegend .cx-chip.cx-dim{opacity:.52}
+#cxLegend .cx-chip:hover{opacity:1}
+#comparison #cxPort{max-height:clamp(375px,62dvh,680px)}
+#overview.expanded #cxPort{max-height:max(375px,calc(100dvh - 315px))}
+@media(max-width:740px){#comparison #cxPort{max-height:76dvh}}
+#cxPort{width:100%;overflow:auto;height:var(--chart-height,auto);max-height:clamp(365px,58dvh,590px);scrollbar-width:thin;scrollbar-color:var(--edge) transparent;overscroll-behavior-inline:contain;touch-action:pan-x pan-y pinch-zoom;position:relative;background-image:radial-gradient(color-mix(in srgb,var(--mut) 20%,transparent) .8px, transparent .95px);background-size:16px 16px;outline-offset:-2px}
+.expanded #cxPort{max-height:max(365px,calc(100dvh - 340px))}
+#cxPort:focus-visible{outline:2px solid var(--green)}
+#cxCanvas{width:max-content;min-width:100%;min-height:100%;display:grid;place-items:center}
+#cxReadout{min-height:50px;gap:10px;margin:0 18px;padding:10px 13px;border:1px solid var(--edge);border-radius:10px;background:var(--paper);font-size:13px;color:var(--soft);line-height:1.7}
+#cxReadout strong{color:var(--text);font-weight:650}
+#cxReadout .ic{vertical-align:middle;color:var(--green)}
+.cx-letters{gap:4px}
+.cx-chain{color:var(--text);flex-wrap:wrap;gap:4px 10px;font-weight:550}
+.cx-chain span{display:inline-flex;align-items:center;gap:10px}
+.cx-chain i{font-size:15px;font-style:normal;line-height:1;color:var(--focus-color)}
+.cx-key{padding:12px 19px 15px;gap:5px 20px;color:var(--mut);font-size:12px;flex-wrap:wrap}
+.cx-key span{gap:6px}
+.cx-hint{margin-left:auto}
+#journeyGuide .flex{flex-wrap:wrap;row-gap:8px}
+#journeyGuide #routeVariant{color:var(--green);background:var(--clear);max-width:255px;height:34px}
+#modal.route-picker{width:min(700px,93vw);max-height:92dvh;overflow:hidden;padding:21px}
+#modal.route-picker[open]{display:flex;flex-direction:column;gap:14px}
+.pick-tools{gap:9px}
+.pick-tools input{min-width:0;flex:1;height:36px;padding:0 11px;font-size:14px;outline-color:var(--green);border-radius:9px;background:var(--clear);border:1px solid var(--edge)}
+.pick-options{overflow:auto;overscroll-behavior:contain;max-height:54dvh;scrollbar-width:thin;border-block:1px solid var(--edge)}
+.pick-options label{cursor:pointer;display:flex;align-items:flex-start;gap:11px;padding:13px 10px;color:var(--mut);font-size:12px}
+.pick-options label:not(:last-child){border-bottom:1px solid var(--edge)}
+.pick-options input{flex:none;width:16px;height:16px;margin:2px 0 0;accent-color:var(--green)}
+.pick-options label:has(:checked){background:color-mix(in srgb,var(--mint) 55%,var(--paper))}
+.pick-options label:has(:disabled){cursor:default;color:var(--mut)}
+.pick-options label:hover{background:var(--clear)}
+.pick-options b{color:var(--green);font-weight:610}
+.pick-options strong{display:block;font-size:13px;font-weight:480;color:var(--text);margin-top:3px}
+.pick-status{justify-content:space-between;gap:7px;flex-wrap:wrap;color:var(--soft);font-size:13px}
+@container(max-width:1090px){
+ .cx-toggle button{padding-inline:8px}
+ .cx-toggle .ic{display:none}
+ .cx-actions{flex-wrap:wrap}
+}
+@container(max-width:780px){
+ #cxLegend{gap:6px;padding-inline:12px}
+ #cxLegend button{padding:0 8px;font-size:12.5px;gap:6px;height:34px}
+ #cxReadout{margin-inline:12px}
+ .cx-hint{margin-left:0}
+ .cx-key{padding:9px 12px 13px}
+ #cxPort{max-height:65dvh}
+ #journeySummary:has(.variant) .j-description{text-align:left}
+}
+@container(max-width:550px){
+ .cx-toggle{flex:1;min-width:0;max-width:225px}
+ .cx-toggle button{font-size:12px;min-width:0;flex:1;padding:0 3px;height:29px}
+ .cx-actions .control{height:28px;padding:0 7px;font-size:11.5px}
+ #journeySummary:has(.cx-actions){margin:10px 9px 0;gap:8px}
+ #journeySummary:has(.cx-actions) .journey-type{gap:4px 6px}
+ #journeySummary:has(.cx-actions) .journey-type b{display:none}
+ #cxLegend{padding:9px 8px 6px;gap:6px}
+ #cxLegend .cx-all{min-width:44px}
+ #cxLegend button{font-size:12px;gap:5px;height:32px}
+ #cxLegend .cx-chip small{display:none}
+ .cx-chip b,.cx-letter{font-size:11px;width:18px;height:18px;border-radius:5px}
+ #cxReadout{margin:4px 8px 0;align-items:flex-start;gap:6px;padding:9px;font-size:12px;}
+ .cx-chain{gap:3px 6px}
+ .cx-chain span{gap:5px}
+ .cx-letters{gap:2px}
+ .cx-key{font-size:11px;gap:4px 10px;padding-inline:9px}
+ .cx-key i{width:17px}
+ #journeyGuide #routeVariant{max-width:170px;height:30px;font-size:12px}
+ #journeyGuide{flex-wrap:wrap}
+ #journeyGuide .flex{gap:6px 8px}
+}
+@container(max-width:340px){
+ .cx-toggle button{font-size:11px;padding:0 1px}
+ #journeyChoose:has(.cx-toggle){gap:8px 4px}
+ #journeyChoose:has(.cx-toggle) .export-journey button{font-size:10.5px}
+ #cxLegend button{font-size:11.5px}
+}
+@media(max-width:540px){
+ #modal.route-picker{padding:14px}
+ .pick-tools{gap:5px}
+ .pick-tools .control{padding-inline:7px}
+ .pick-status{font-size:11.5px}
+ .pick-options label{padding-inline:6px}
+}

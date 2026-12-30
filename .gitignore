@@ -1,0 +1,25 @@
+# Development tools and local settings
+node_modules/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+playwright-report/
+test-results/
+/.codex/
+/.agents/
+/AI-Compass.zip
+
+# Earlier standalone copies. The repository ships index.html and docs/.
+/AI发展时间线.html
+/AI学习手册.md
+/AI技术演进全景.png
+/CoT-RAG-ReAct-SWE-agent-横向对比.*
+/ReAct完整关联.svg
+/ReAct技术脉络.svg
+/Transformer到SWE-agent*.md
+/Transformer到SWE-agent*.svg
+/Transformer分叉点-路线对比.png

@@ -1,0 +1,161 @@
+1301.3781|论文|2013-01-16|Tomas Mikolov 等|Efficient Estimation of Word Representations in Vector Space|https://arxiv.org/abs/1301.3781
+1312.6114|论文|2013-12-20|Diederik P Kingma 等|Auto-Encoding Variational Bayes|https://arxiv.org/abs/1312.6114
+1312.5602|论文|2013-12-19|Volodymyr Mnih 等|Playing Atari with Deep Reinforcement Learning|https://arxiv.org/abs/1312.5602
+1406.2661|论文|2014-06-10|Ian J. Goodfellow 等|Generative Adversarial Networks|https://arxiv.org/abs/1406.2661
+1409.3215|论文|2014-09-10|Ilya Sutskever 等|Sequence to Sequence Learning with Neural Networks|https://arxiv.org/abs/1409.3215
+1409.0473|论文|2014-09-01|Dzmitry Bahdanau 等|Neural Machine Translation by Jointly Learning to Align and Translate|https://arxiv.org/abs/1409.0473
+1412.6980|论文|2014-12-22|Diederik P. Kingma 等|Adam: A Method for Stochastic Optimization|https://arxiv.org/abs/1412.6980
+1512.03385|论文|2015-12-10|Kaiming He 等|Deep Residual Learning for Image Recognition|https://arxiv.org/abs/1512.03385
+1706.03762|论文|2017-06-12|Ashish Vaswani 等|Attention Is All You Need|https://arxiv.org/abs/1706.03762
+1707.06347|论文|2017-07-20|John Schulman 等|Proximal Policy Optimization Algorithms|https://arxiv.org/abs/1707.06347
+1712.01815|论文|2017-12-05|David Silver 等|Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm|https://arxiv.org/abs/1712.01815
+1810.04805|论文|2018-10-11|Jacob Devlin 等|BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding|https://arxiv.org/abs/1810.04805
+2001.08361|论文|2020-01-23|Jared Kaplan 等|Scaling Laws for Neural Language Models|https://arxiv.org/abs/2001.08361
+2005.11401|论文|2020-05-22|Patrick Lewis 等|Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks|https://arxiv.org/abs/2005.11401
+2005.14165|论文|2020-05-28|Tom B. Brown 等|Language Models are Few-Shot Learners|https://arxiv.org/abs/2005.14165
+2006.11239|论文|2020-06-19|Jonathan Ho 等|Denoising Diffusion Probabilistic Models|https://arxiv.org/abs/2006.11239
+2010.11929|论文|2020-10-22|Alexey Dosovitskiy 等|An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale|https://arxiv.org/abs/2010.11929
+2101.03961|论文|2021-01-11|William Fedus 等|Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity|https://arxiv.org/abs/2101.03961
+2106.09685|论文|2021-06-17|Edward J. Hu 等|LoRA: Low-Rank Adaptation of Large Language Models|https://arxiv.org/abs/2106.09685
+2107.03374|论文|2021-07-07|Mark Chen 等|Evaluating Large Language Models Trained on Code|https://arxiv.org/abs/2107.03374
+2112.10752|论文|2021-12-20|Robin Rombach 等|High-Resolution Image Synthesis with Latent Diffusion Models|https://arxiv.org/abs/2112.10752
+2201.11903|论文|2022-01-28|Jason Wei 等|Chain-of-Thought Prompting Elicits Reasoning in Large Language Models|https://arxiv.org/abs/2201.11903
+2203.02155|论文|2022-03-04|Long Ouyang 等|Training language models to follow instructions with human feedback|https://arxiv.org/abs/2203.02155
+2203.15556|论文|2022-03-29|Jordan Hoffmann 等|Training Compute-Optimal Large Language Models|https://arxiv.org/abs/2203.15556
+2205.14135|论文|2022-05-27|Tri Dao 等|FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness|https://arxiv.org/abs/2205.14135
+2210.03629|论文|2022-10-06|Shunyu Yao 等|ReAct: Synergizing Reasoning and Acting in Language Models|https://arxiv.org/abs/2210.03629
+2212.08073|论文|2022-12-15|Yuntao Bai 等|Constitutional AI: Harmlessness from AI Feedback|https://arxiv.org/abs/2212.08073
+2302.04761|论文|2023-02-09|Timo Schick 等|Toolformer: Language Models Can Teach Themselves to Use Tools|https://arxiv.org/abs/2302.04761
+2302.13971|论文|2023-02-27|Hugo Touvron 等|LLaMA: Open and Efficient Foundation Language Models|https://arxiv.org/abs/2302.13971
+2303.08774|论文|2023-03-15|OpenAI|GPT-4 Technical Report|https://arxiv.org/abs/2303.08774
+2305.18290|论文|2023-05-29|Rafael Rafailov 等|Direct Preference Optimization: Your Language Model is Secretly a Reward Model|https://arxiv.org/abs/2305.18290
+2309.06180|论文|2023-09-12|Woosuk Kwon 等|Efficient Memory Management for Large Language Model Serving with PagedAttention|https://arxiv.org/abs/2309.06180
+2310.06770|论文|2023-10-10|Carlos E. Jimenez 等|SWE-bench: Can Language Models Resolve Real-World GitHub Issues?|https://arxiv.org/abs/2310.06770
+2401.04088|论文|2024-01-08|Albert Q. Jiang 等|Mixtral of Experts|https://arxiv.org/abs/2401.04088
+2402.03300|论文|2024-02-05|Zhihong Shao 等|DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models|https://arxiv.org/abs/2402.03300
+2405.15793|论文|2024-05-06|John Yang 等|SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering|https://arxiv.org/abs/2405.15793
+2412.19437|论文|2024-12-27|DeepSeek-AI|DeepSeek-V3 Technical Report|https://arxiv.org/abs/2412.19437
+2501.12948|论文|2025-01-22|DeepSeek-AI|DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning|https://arxiv.org/abs/2501.12948
+1603.02754|论文|2016-03-09|Tianqi Chen 等|XGBoost: A Scalable Tree Boosting System|https://arxiv.org/abs/1603.02754
+1609.02907|论文|2016-09-09|Thomas N. Kipf 等|Semi-Supervised Classification with Graph Convolutional Networks|https://arxiv.org/abs/1609.02907
+1706.03741|论文|2017-06-12|Paul Christiano 等|Deep reinforcement learning from human preferences|https://arxiv.org/abs/1706.03741
+2009.03300|论文|2020-09-07|Dan Hendrycks 等|Measuring Massive Multitask Language Understanding|https://arxiv.org/abs/2009.03300
+2103.00020|论文|2021-02-26|Alec Radford 等|Learning Transferable Visual Models From Natural Language Supervision|https://arxiv.org/abs/2103.00020
+2108.07258|论文|2021-08-16|Rishi Bommasani 等|On the Opportunities and Risks of Foundation Models|https://arxiv.org/abs/2108.07258
+2303.11366|论文|2023-03-20|Noah Shinn 等|Reflexion: Language Agents with Verbal Reinforcement Learning|https://arxiv.org/abs/2303.11366
+2305.14314|论文|2023-05-23|Tim Dettmers 等|QLoRA: Efficient Finetuning of Quantized LLMs|https://arxiv.org/abs/2305.14314
+2312.00752|论文|2023-12-01|Albert Gu 等|Mamba: Linear-Time Sequence Modeling with Selective State Spaces|https://arxiv.org/abs/2312.00752
+2404.07972|论文|2024-04-11|Tianbao Xie 等|OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments|https://arxiv.org/abs/2404.07972
+2408.03314|论文|2024-08-06|Charlie Snell 等|Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters|https://arxiv.org/abs/2408.03314
+2503.14499|论文|2025-03-18|Thomas Kwa 等|Measuring AI Ability to Complete Long Software Tasks|https://arxiv.org/abs/2503.14499
+2610.24206|论文|2026-10-16|Soham Dan 等|SWE-Bench Pro V2: A Cleaner, Harder-to-Game Coding Benchmark|https://arxiv.org/abs/2610.24206
+2612.35119|论文|2026-12-21|Henry R. Ehrenberg 等|Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers|https://arxiv.org/abs/2612.35119
+2509.16941|论文|2025-09-21|Xiang Deng 等|SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?|https://arxiv.org/abs/2509.16941
+2504.13837|论文|2025-04-18|Yang Yue 等|Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?|https://arxiv.org/abs/2504.13837
+2606.22317|论文|2026-06-21|Pengxiang Cai 等|Curriculum Reinforcement Learning Can Incentivize Reasoning Capacity in LLMs Beyond the Base Model|https://arxiv.org/abs/2606.22317
+2601.11868|论文|2026-01-17|Mike A. Merrill 等|Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces|https://arxiv.org/abs/2601.11868
+1701.06538|论文|2017-01-23|Noam Shazeer 等|Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer|https://arxiv.org/abs/1701.06538
+2307.15818|论文|2023-07-28|Anthony Brohan 等|RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control|https://arxiv.org/abs/2307.15818
+2304.08485|论文|2023-04-17|Haotian Liu 等|Visual Instruction Tuning|https://arxiv.org/abs/2304.08485
+mp|论文|1943|W. McCulloch、W. Pitts|A Logical Calculus of the Ideas Immanent in Nervous Activity|https://doi.org/10.1007/BF02478259
+turing|论文|1950|Alan Turing|Computing Machinery and Intelligence|https://doi.org/10.1093/mind/LIX.236.433
+dart|史料|1956|Dartmouth College|Artificial Intelligence (AI) Coined at Dartmouth|https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth
+plan|史料|1955|John McCarthy 等|A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence|https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html
+bell|论文|1957|Richard Bellman|A Markovian Decision Process|https://iumj.org/article/1116/
+per|论文|1958|Frank Rosenblatt|The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain|https://pubmed.ncbi.nlm.nih.gov/13602029/
+sam|论文|1959|Arthur Samuel|Some Studies in Machine Learning Using the Game of Checkers|https://doi.org/10.1147/rd.33.0210
+den|史料|1965|Edward Feigenbaum|Stanford 口述档案 · DENDRAL Original 1965|https://cs.stanford.edu/people/eaf/wordpress/eaf-commentary/
+eliza|论文|1966|Joseph Weizenbaum|ELIZA — A Computer Program for the Study of Natural Language Communication Between Man and Machine|https://doi.org/10.1145/365153.365168
+knn|论文|1967|Thomas Cover、Peter Hart|Nearest Neighbor Pattern Classification|https://doi.org/10.1109/TIT.1967.1053964
+light|报告|1973|James Lighthill|Artificial Intelligence: A General Survey|https://www.aiai.ed.ac.uk/events/lighthill1973/lighthill.pdf
+debate|史料|1973|University of Edinburgh|The Lighthill Controversy Debate|https://www.aiai.ed.ac.uk/events/lighthill1973/
+em|论文|1977|A. P. Dempster 等|Maximum Likelihood from Incomplete Data via the EM Algorithm|https://doi.org/10.1111/j.2517-6161.1977.tb01600.x
+hop|论文|1982|John Hopfield|Neural Networks and Physical Systems with Emergent Collective Computational Abilities|https://pmc.ncbi.nlm.nih.gov/articles/PMC346238/
+tree|论文|1986|J. Ross Quinlan|Induction of Decision Trees|https://doi.org/10.1007/BF00116251
+bp|论文|1986|David Rumelhart、Geoffrey Hinton、Ronald Williams|Learning Representations by Back-Propagating Errors|https://www.nature.com/articles/323533a0
+td|论文|1988|Richard Sutton|Learning to Predict by the Methods of Temporal Differences|https://doi.org/10.1007/BF00115009
+q|论文|1992|Christopher Watkins、Peter Dayan|Q-learning|https://www.gatsby.ucl.ac.uk/~dayan/papers/wd92.html
+rein|论文|1992|Ronald Williams|Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning|https://doi.org/10.1007/BF00992696
+svm|论文|1995|Corinna Cortes、Vladimir Vapnik|Support-Vector Networks|https://doi.org/10.1007/BF00994018
+blue|史料|1997|IBM|Deep Blue|https://www.ibm.com/history/deep-blue
+lstm|论文|1997|Sepp Hochreiter、Jürgen Schmidhuber|Long Short-Term Memory|https://pubmed.ncbi.nlm.nih.gov/9377276/
+lenet|论文|1998|Yann LeCun 等|Gradient-Based Learning Applied to Document Recognition|https://doi.org/10.1109/5.726791
+rf|论文|2001|Leo Breiman|Random Forests|https://veridicaldatasciencebook.stat.berkeley.edu/~breiman/randomforest2001.pdf
+bengio|论文|2003|Yoshua Bengio 等|A Neural Probabilistic Language Model|https://www.jmlr.org/papers/v3/bengio03a.html
+dbn|论文|2006|Geoffrey Hinton 等|A Fast Learning Algorithm for Deep Belief Nets|https://pubmed.ncbi.nlm.nih.gov/16764513/
+img|论文|2009|Jia Deng 等|ImageNet: A Large-Scale Hierarchical Image Database|https://image-net.org/static_files/papers/imagenet_cvpr09.pdf
+watson|史料|2011|IBM|Watson, Jeopardy! Champion|https://www.ibm.com/history/watson-jeopardy
+alex|论文|2012|Alex Krizhevsky、Ilya Sutskever、Geoffrey Hinton|ImageNet Classification with Deep Convolutional Neural Networks|https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html
+dqn|论文|2015|Volodymyr Mnih 等|Human-Level Control Through Deep Reinforcement Learning|https://www.nature.com/articles/nature14236
+go|论文|2016-01|David Silver 等|Mastering the Game of Go with Deep Neural Networks and Tree Search|https://www.nature.com/articles/nature16961
+gpt|博客|2018-06-11|OpenAI|Improving Language Understanding with Unsupervised Learning|https://openai.com/index/language-unsupervised/
+gpt2|博客|2019-02-14|OpenAI|Better Language Models and Their Implications|https://openai.com/index/better-language-models/
+af|论文|2021-07|John Jumper 等|Highly Accurate Protein Structure Prediction with AlphaFold|https://www.nature.com/articles/s41586-021-03819-2
+chat|发布|2022-11-30|OpenAI|Introducing ChatGPT|https://openai.com/index/chatgpt/
+ver|发布|2024-08-13|OpenAI、SWE-bench 团队|Introducing SWE-bench Verified|https://openai.com/index/introducing-swe-bench-verified/
+o1|博客|2024-09-12|OpenAI|Learning to Reason with LLMs|https://openai.com/index/learning-to-reason-with-llms/
+mcp|发布|2024-11-25|Anthropic|Introducing the Model Context Protocol|https://www.anthropic.com/news/model-context-protocol
+agent|博客|2024-12-19|Anthropic|Building Effective Agents|https://www.anthropic.com/research/building-effective-agents
+tab|论文|2025-01|Noah Hollmann 等|Accurate Predictions on Small Data with a Tabular Foundation Model|https://www.nature.com/articles/s41586-024-08328-6
+robot|发布|2025-03-12|Google DeepMind|Introducing Gemini Robotics and Gemini Robotics-ER|https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world/
+metr|博客|2025-03-19|METR|Measuring AI Ability to Complete Long Software Tasks|https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+qwen|博客|2025-04-29|Qwen Team|Qwen3: Think Deeper, Act Faster|https://qwenlm.github.io/blog/qwen3/
+alphae|博客|2025-05-14|Google DeepMind|AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms|https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
+ctx|博客|2025-09-29|Anthropic|Effective Context Engineering for AI Agents|https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
+long|博客|2025-11-26|Anthropic|Effective Harnesses for Long-Running Agents|https://www.anthropic.com/research/effective-harnesses-for-long-running-agents
+evals|博客|2026-01-09|Anthropic|Demystifying Evals for AI Agents|https://www.anthropic.com/research/demystifying-evals-for-ai-agents
+harness|博客|2026-02-11|OpenAI|Harness Engineering: Leveraging Codex in an Agent-First World|https://openai.com/index/harness-engineering/
+q35|发布|2026-02-16|Alibaba|Qwen3.5, a Natively Multimodal Model Built for High-Efficiency Inference|https://home.alibabagroup.com/en-US/document-1960233590314762240
+audit|报告|2026-02-23|OpenAI|Why SWE-bench Verified No Longer Measures Frontier Coding Capabilities|https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/
+ds4|发布|2026-04-24|DeepSeek|DeepSeek V4 Preview Release|https://api-docs.deepseek.com/news/news260424/
+astra|发布|2026-12-11|OpenAI|Introducing GPT-6.3 Astra|https://openai.com/index/introducing-gpt-6-3-astra/
+asys|报告|2026-12-11|OpenAI|GPT-6.3 Astra System Card|https://deploymentsafety.openai.com/gpt-6-3-astra
+ds41|发布|2026-12-14|DeepSeek|DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort|https://api-docs.deepseek.com/news/news261214/
+live|报告|2026-12-18|OpenAI|GPT-Live-1.2 System Card|https://deploymentsafety.openai.com/gpt-live-1-2
+helium|报告|2026-12-18|Google DeepMind|Gemini Helium · Model Card|https://deepmind.google/models/model-cards/gemini-helium/
+opus|发布|2026-12-21|Anthropic|Introducing Claude Opus 5.6 and Claude Sonnet 5.6|https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+epoch|报告|2026-12-22|Epoch AI|Laptop-Sized Open Models Match Frontier 11 Months Later|https://epoch.ai/data-insights/laptop-open-models-eci-gap
+tiny|报告|2026-12|Fermion Research|Neutrino-2: Frontier 26B Reasoning in 4.8 GB|https://www.fermionresearch.com/research/neutrino-2/
+compact|发布|2026-12-28|Fermion Research|Release Notes · 0.3.45 · 12 GB NVIDIA Cards|https://www.fermionresearch.com/changelog/
+intro|教程|2018|Sutton、Barto|Reinforcement Learning: An Introduction · 第 2 版|https://mitpress.mit.edu/9780262039246/reinforcement-learning/
+spin|教程||OpenAI Spinning Up|Key Concepts in RL|https://spinningup.openai.com/en/latest/spinningup/rl_intro.html
+colah|博客|2015|Christopher Olah|Understanding LSTM Networks|https://colah.github.io/posts/2015-08-Understanding-LSTMs/
+distill|博客|2016|Chris Olah、Shan Carter|Attention and Augmented Recurrent Neural Networks|https://distill.pub/2016/augmented-rnns/
+attn|博客|2017|Google Research|Transformer: A Novel Neural Network Architecture for Language Understanding|https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/
+jay|博客|2018|Jay Alammar|The Illustrated Transformer|https://jalammar.github.io/illustrated-transformer/
+d2l|教程||动手学深度学习|前向传播、反向传播和计算图|https://zh.d2l.ai/chapter_multilayer-perceptrons/backprop.html
+d2lt|教程||动手学深度学习|Transformer 的原理与实现|https://zh.d2l.ai/chapter_attention-mechanisms/transformer.html
+hrl|教程||动手学强化学习|时序差分算法与 Q-learning|https://hrl.boyuai.com/chapter/1/%E6%97%B6%E5%BA%8F%E5%B7%AE%E5%88%86%E7%AE%97%E6%B3%95/
+hug|教程||Hugging Face 中文课程|思维机制与 ReAct 方法|https://huggingface.co/learn/agents-course/zh-CN/unit1/thoughts
+react|项目||Yao 等|ReAct 项目页 · 交互轨迹与代码|https://react-lm.github.io/
+actpaper|论文|2023|Shunyu Yao 等|ReAct · ICLR 2023 会议版|https://openreview.net/pdf?id=WE_vluYUL-X
+swepaper|论文|2024|Carlos E. Jimenez 等|SWE-bench · ICLR 2024 会议版|https://openreview.net/pdf?id=VTF8yNQM66
+swe|项目||SWE-bench 团队|SWE-bench · 数据集、版本与常见问题|https://www.swebench.com/SWE-bench/faq/
+repo|项目||SWE-bench 团队|SWE-bench · 评测代码与运行说明|https://github.com/SWE-bench/SWE-bench
+aci|项目||SWE-agent 团队|Agent-Computer Interface · 工具界面设计|https://github.com/SWE-agent/SWE-agent/blob/main/docs/background/aci.md
+ai26|报告|2026|Stanford HAI|AI Index Report 2026 · Technical Performance|https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance
+sora|报告|2024-02-15|OpenAI|Video Generation Models as World Simulators|https://openai.com/index/video-generation-models-as-world-simulators/
+proof|博客|2024-07-25|Google DeepMind|AI Achieves Silver-Medal Standard Solving International Mathematical Olympiad Problems|https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/
+r1repo|项目||DeepSeek|DeepSeek-R1 · 模型、蒸馏与使用说明|https://github.com/deepseek-ai/DeepSeek-R1
+v3repo|项目||DeepSeek|DeepSeek-V3 · 结构、权重和推理说明|https://github.com/deepseek-ai/DeepSeek-V3
+codex|发布|2025-05-16|OpenAI|Introducing Codex|https://openai.com/index/introducing-codex/
+five|发布|2025-08-07|OpenAI|Introducing GPT-5|https://openai.com/index/introducing-gpt-5/
+gem|博客|2025-11-18|Google|Gemini 3 for Developers|https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers/
+roles|博客|2026-03-24|Anthropic|Harness Design for Long-Running Apps|https://www.anthropic.com/research/harness-design-long-running-apps
+six|发布|2026-09|OpenAI|GPT-6 Astra: A New Generation of Intelligence|https://openai.com/index/gpt-6-astra/
+sixsys|报告|2026-09|OpenAI|GPT-6 Astra System Card|https://deploymentsafety.openai.com/gpt-6-astra
+gptPaper|论文|2018-06|Alec Radford 等|Improving Language Understanding by Generative Pre-Training|https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
+gpt2Paper|论文|2019-02|Alec Radford 等|Language Models are Unsupervised Multitask Learners|https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+denPaper|论文|1968|Bruce Buchanan 等|Heuristic DENDRAL — A Program for Generating Explanatory Hypotheses in Organic Chemistry|https://ntrs.nasa.gov/citations/19680054644
+bluePaper|论文|2002|Murray Campbell 等|Deep Blue|https://doi.org/10.1016/S0004-3702(01)00129-1
+watsonPaper|论文|2010|David Ferrucci 等|Building Watson: An Overview of the DeepQA Project|https://doi.org/10.1609/aimag.v31i3.2303
+proofPaper|论文|2025|Thomas Hubert 等|Olympiad-Level Formal Mathematical Reasoning with Reinforcement Learning|https://www.nature.com/articles/s41586-025-09833-y
+o1Card|报告|2024-12-21|OpenAI|OpenAI o1 System Card|https://arxiv.org/abs/2412.16720
+mcpSpec|项目|2024-11|Model Context Protocol|Model Context Protocol · Architecture · 2024-11-05|https://modelcontextprotocol.io/specification/2024-11-05/architecture
+robotPaper|论文|2025-03-25|Gemini Robotics Team|Gemini Robotics: Bringing AI into the Physical World|https://arxiv.org/abs/2503.20020
+qwenPaper|报告|2025-05-14|An Yang 等|Qwen3 Technical Report|https://arxiv.org/abs/2505.09388
+alphaePaper|报告|2025-06-16|Alexander Novikov 等|AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery|https://arxiv.org/abs/2506.13131
+codexCard|报告|2025-05-16|OpenAI|Addendum to o3 and o4-mini System Card: Codex|https://openai.com/index/o3-o4-mini-codex-system-card-addendum/
+fiveCard|报告|2025-08-07|OpenAI|GPT-5 System Card|https://openai.com/index/gpt-5-system-card/
+gemCard|报告|2026-05|Google DeepMind|Gemini 3 Pro Model Card|https://deepmind.google/models/model-cards/gemini-3-pro/
+v4report|报告|2026|DeepSeek|DeepSeek-V4 · Technical Report|https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/553034d7dd9e06c2eeaee68cf85a17d6d4754cf0/DeepSeek_V4.pdf

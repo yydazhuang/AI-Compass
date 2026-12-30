@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>人工智能发展史 · {{projectName}}</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23068170'/%3E%3Cpath d='M4 16 16 4l12 12-12 12zM10 16l6-6 6 6-6 6z' stroke='white' fill='none' stroke-width='2'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap navbar">
+    <button class="brand" data-act="home" aria-label="{{projectName}} 首页">
+      <svg viewBox="0 0 36 36" width="35" height="35" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.45" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M3 25 15 5h6l12 20-3 5H6z"/><path d="m9 25 9-15 9 15H15l6-10M12 20l6 10"/></g></svg>
+      <span>{{projectName}}</span>
+    </button>
+    <nav aria-label="主导航">
+      <button data-page="map">时间线</button><button data-page="learn">学习路径</button><button data-page="refs">资料库</button>
+      <button id="benchOpen" data-bench="open" aria-haspopup="dialog">节点对比<b class="bench-num"></b></button>
+    </nav>
+    <div class="actions">
+      <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="搜索技术、论文或作者" aria-label="搜索技术、论文或作者" autocomplete="off"><kbd>/</kbd></label>
+      <button data-page="saved" class="bookbtn" aria-label="我的收藏"><i data-icon="bookmark"></i><span>收藏</span><b id="savedNum"></b></button>
+      <button data-act="theme" id="theme" class="sq" aria-label="切换深浅色"></button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div id="hero">
+    <svg id="art" viewBox="0 0 680 190" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+    <div id="intro"></div>
+  </div>
+  <section class="map-panel" id="overview" aria-label="技术演进全景图">
+    <div class="map-top"><div class="flex map-heading"><h2>技术演进全景</h2><button id="about" data-act="about" class="muted" aria-label="时间与关系说明"><span>分段时间轴</span> <i data-icon="info"></i></button><button id="chooseMode" data-bench="mode" aria-pressed="false"><i data-icon="checkBox"></i>勾选对比</button></div>
+      <div class="flex map-ops"><span class="tip"><i data-icon="mouse"></i><span>悬停预览，点击节点追踪技术脉络</span></span>
+        <div class="map-mode" role="group" aria-label="选择视图">
+          <button data-mode="time" aria-pressed="true"><i data-icon="timeline"></i>时间轴</button>
+          <button data-mode="graph" aria-pressed="false"><i data-icon="fork"></i>相邻关系</button>
+          <button data-mode="multi" aria-pressed="false"><i data-icon="multi"></i>多级脉络</button>
+          <button data-mode="route" aria-pressed="false"><i data-icon="route"></i>两点路径</button>
+        </div>
+        <button class="sq" data-act="expand" id="expand" title="展开全景图" aria-label="展开全景图"><i data-icon="expand"></i></button>
+      </div>
+    </div>
+    <div id="benchStrip" hidden></div>
+    <div id="traceBar" hidden></div>
+    <div class="chart-scroll" id="scroller"><div id="chart"></div></div>
+    <div id="lineage" hidden></div>
+    <section id="multiView" aria-label="多级技术脉络" hidden>
+      <div class="multi-tools">
+        <div id="depthControls"></div>
+        <div class="zoomset" role="group" aria-label="视图控制">
+          <button data-zoom="out" aria-label="缩小" title="缩小">−</button>
+          <button data-zoom="reset" title="还原到 100%" aria-label="原始大小" id="zoomValue">100%</button>
+          <button data-zoom="in" aria-label="放大" title="放大">+</button>
+          <button data-zoom="fit" aria-label="适应全图" title="适应画布"><i data-icon="fit"></i>适应全图</button>
+          <button data-zoom="center" aria-label="定位中心" title="定位中心节点"><i data-icon="target"></i>定位中心</button>
+        </div>
+      </div>
+      <div id="multiFrame">
+        <div id="multiPort" tabindex="0" aria-label="关系图，可滚动或拖动画布。选择节点可切换中心">
+          <div id="multiSurface"><div id="multiScene"></div></div>
+        </div>
+      </div>
+      <div id="pathReader"></div>
+    </section>
+    <section id="journeyView" aria-label="两点之间的技术演进路径" hidden>
+      <div id="journeyChoose"></div>
+      <div id="journeyResult">
+        <div id="journeySummary" aria-live="polite"></div>
+        <div id="comparison" hidden>
+          <div id="cxLegend" role="group" aria-label="高亮路线"></div>
+          <div id="cxPort" tabindex="0" aria-label="路线合并图，可滚动查看"><div id="cxCanvas"></div></div>
+          <div id="cxReadout"></div>
+          <div class="cx-key"><span><i class="solidLine"></i>采用或演进</span><span><i class="dashLine"></i>评测或对读</span><span class="cx-hint">悬停预览整条路线，点击路线锁定高亮</span></div>
+        </div>
+        <div id="journeyRoad" role="group" aria-label="演进路径，点选节点跳到说明"></div>
+      </div>
+      <div id="journeyGuide"></div>
+      <div id="journeyLessons"></div>
+    </section>
+    <div id="traceFoot" hidden></div>
+    <div class="map-foot"><span><i class="ring"></i>代表节点</span><span><i class="solid"></i>相关进展</span><span class="touchcue">左右滑动查看年代</span><button data-act="reset" id="clearMap" hidden>清除筛选</button><span class="scale-note">阶段等宽，节点按先后等距排列</span></div>
+    <section id="benchInline" hidden aria-label="已选节点对比预览"></section>
+  </section>
+  <div id="bodyView"></div>
+  <footer><span>{{projectName}}</span><span>资料核至 2026.12.29</span><button data-act="about">选编说明与时间口径</button></footer>
+</main>
+<div id="peek" role="tooltip" hidden></div>
+<dialog id="drawer" aria-label="节点详情"></dialog>
+<dialog id="jointDialog" aria-labelledby="jointHeading"></dialog>
+<dialog id="benchDialog" aria-labelledby="benchTitle"></dialog>
+<dialog id="benchPicker" aria-labelledby="benchPickerTitle"></dialog>
+<dialog id="modal" aria-label="选编说明"></dialog>
+<button id="up" class="sq" data-act="top" aria-label="返回顶部" hidden><i data-icon="up"></i></button>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>浏览器需要启用 JavaScript 才能查看互动时间线。也可以阅读 <a href="docs/AI学习手册.md">AI 学习手册</a>。</noscript>
+<script type="application/json" id="content">/*DATA*/</script>
+<script>/*LOGIC*/</script>
+</body>
+</html>

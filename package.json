@@ -1,0 +1,11 @@
+{
+  "name": "ai-compass",
+  "version": "1.0.0",
+  "private": true,
+  "description": "中文交互式 AI 技术时间线与学习图谱",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node src/test-lineage.mjs && node src/test-journey.mjs && node src/test-compare.mjs && node src/test-junctions.mjs && node src/test-node-table.mjs",
+    "poster": "node src/export-poster.mjs"
+  }
+}

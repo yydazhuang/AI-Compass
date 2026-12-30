@@ -1,0 +1,181 @@
+/* Multi-level reading view */
+#overview.multilevel #about span{display:none}
+#overview.multilevel #about{padding:0;background:none}
+.multilevel #traceBar{border-top:1px solid var(--line);padding:13px 0 6px;align-items:center}
+#centerPicker{font-size:15px;max-width:245px;font-weight:660;letter-spacing:-.2px;border-color:var(--edge);height:35px;color:var(--text);line-height:1.4;padding-left:10px;min-width:0;text-overflow:ellipsis}
+#centerPicker:hover{color:var(--green);border-color:var(--green)}
+#multiView{min-width:0}
+.multi-tools,.zoomset,#depthControls,.depthField,.depthStep,.levelPresets,.flow-meta,#pathReader,.route-title,.chain,.chain>span,.inspect-rel{display:flex;align-items:center}
+.multi-tools{justify-content:space-between;gap:9px 18px;flex-wrap:wrap;padding:9px 0 15px}
+#depthControls{gap:14px;flex-wrap:wrap}
+.depthField{gap:8px}
+.depthField label{font-size:13px;font-weight:640;color:var(--side);white-space:nowrap}
+.depthStep,.zoomset{border:1px solid var(--edge);border-radius:9px;overflow:hidden;color:var(--soft);background:var(--paper);line-height:1}
+.depthStep button,.zoomset button{width:31px;height:32px;justify-content:center;font-size:17px;font-weight:450;flex:none}
+.depthStep select{appearance:auto;color:var(--text);border:0;background:var(--clear);font-size:13px;padding:0 3px 0 7px;height:32px;min-width:60px;text-align:center;line-height:normal;border-radius:0}
+.depthStep button:hover:not(:disabled){color:var(--side);background:var(--sidewash)}
+.multi-tools button:focus-visible,.multi-tools select:focus-visible{outline-offset:-2px}
+.depthStep button:disabled,.zoomset button:disabled{opacity:.32}
+.levelPresets{gap:7px}
+.levelPresets button{font-size:12.5px;font-weight:550;height:34px;color:var(--soft);border-radius:8px;border:1px solid var(--edge);padding:0 10px;white-space:nowrap}
+.levelPresets button:enabled:first-child{color:var(--green)}
+.levelPresets button:hover:enabled,.zoomset button:hover:enabled{background:var(--mint);color:var(--green)}
+.zoomset button:nth-child(n+4){border-left:1px solid var(--edge);width:auto;gap:6px;font-size:12px;font-weight:500;padding:0 10px;white-space:nowrap}
+.zoomset .ic{height:15px;width:15px}
+#zoomValue{font:13px var(--mono);width:49px}
+#multiFrame{position:relative;border:1px solid var(--edge);border-radius:14px;background:var(--bg);overflow:hidden;isolation:isolate}
+#multiPort{--ideal:320px;position:relative;outline-offset:-2px;overflow:auto;width:100%;height:clamp(320px,var(--ideal),min(53dvh,590px));scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--mut) 45%,transparent) var(--clear);overscroll-behavior-x:contain;overflow-anchor:none;touch-action:pan-x pan-y pinch-zoom}
+#multiPort:focus-visible{outline:2px solid var(--green);border-radius:12px}
+#multiSurface{position:relative;min-width:100%;min-height:100%;overflow:clip;background-image:radial-gradient(color-mix(in srgb,var(--mut) 21%,transparent) .75px,transparent .95px);background-size:17px 17px;user-select:none;-webkit-user-select:none}
+#multiPort.can-pan #multiSurface{cursor:grab}
+#multiPort.can-pan.panning #multiSurface{cursor:grabbing}
+#multiScene{position:absolute;transform-origin:0 0;left:0;top:0;isolation:isolate}
+.flow-links{position:absolute;left:0;top:0;z-index:0;overflow:visible}
+.flow-edge{color:var(--side);transition:opacity .14s}
+.flow-line,.flow-hit{stroke:currentColor;fill:none;stroke-width:1.9px;stroke-linecap:round}
+.flow-line{opacity:.7;pointer-events:none}
+.flow-hit{pointer-events:stroke;cursor:pointer;stroke:transparent;stroke-width:15px}
+.flow-edge.indirect .flow-line{stroke-dasharray:5 5;opacity:.57}
+.flow-edge.on-path .flow-line{opacity:.94;stroke-width:2.3px}
+.flow-edge:is(.chosen,:hover) .flow-line{stroke-width:3.4px;opacity:1}
+#multiScene.spotlight .flow-edge:not(.on-path){opacity:.15}
+#multiScene.spotlight .flow-node:not(.on-path){opacity:.34}
+#multiScene.spotlight .flow-node.on-path:not(.focus){border-color:var(--side);box-shadow:0 0 0 3px var(--sidewash),var(--shadow)}
+.flow-node{position:absolute;left:0;top:0;transform:translate(-50%,-50%);z-index:1;display:flex;flex-direction:column;justify-content:center;align-items:stretch;width:var(--node-w);height:var(--node-h);border-radius:12px;gap:6px;text-align:left;padding:9px 12px 10px;color:var(--text);background:linear-gradient(145deg,var(--paper) 18%,var(--sidewash));border:1.5px solid color-mix(in srgb,var(--side) 51%,var(--paper));box-shadow:0 3px 8px #1e364706;transition:box-shadow .14s,border-color .14s,opacity .14s}
+.flow-meta{justify-content:space-between;gap:4px;white-space:nowrap;color:var(--side);font-size:11px;line-height:1.25}
+.flow-meta time{color:var(--side);font:600 12.5px var(--mono)}
+.flow-meta span{font-size:11.5px;font-weight:540}
+.flow-node strong{font-size:14px;font-weight:665;letter-spacing:-.28px;line-height:1.28;overflow-wrap:anywhere;text-wrap:balance}
+.flow-node:not(.focus):hover,.flow-node:not(.focus):focus-visible{border-color:var(--side);color:var(--side);background:var(--sidewash)}
+.flow-node.focus{--side:var(--core-ink);background:linear-gradient(125deg,color-mix(in srgb,var(--core) 88%,#2ace98),var(--core));color:var(--core-ink);border-color:var(--core);box-shadow:0 0 0 5px color-mix(in srgb,var(--green) 12%,transparent),0 4px 18px #0048381f}
+.flow-node.focus strong{font-size:15px}
+.flow-node.focus:hover{box-shadow:0 0 0 5px color-mix(in srgb,var(--green) 20%,transparent)}
+.flow-node:focus-visible{outline-offset:4px}
+#pathReader{gap:9px 17px;min-height:58px;flex-wrap:wrap;padding:11px 3px 6px;font-size:13px;color:var(--soft)}
+.route-title{font-size:13px;gap:7px;color:var(--green);font-weight:630;white-space:nowrap}
+.route-title .ic{width:16px;height:16px}
+.chain{gap:2px 0;flex-wrap:wrap;flex:1;line-height:1.3}
+.chain>span{white-space:nowrap}
+.path-stop{font-size:13px;color:var(--text);font-weight:560;white-space:nowrap;border-radius:5px;padding:4px 5px}
+.path-stop.focus{color:var(--green);background:var(--mint);font-weight:680}
+.path-stop:not(.focus):hover{color:var(--side);background:var(--sidewash)}
+.path-link{font-size:16px;min-width:24px;padding:3px 1px;color:var(--mut);border-radius:5px}
+.path-link:hover{color:var(--green);background:var(--clear)}
+.inspect-rel{width:100%;justify-content:space-between;gap:10px;padding:2px 0}
+.inspect-rel>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 15px}
+.inspect-rel b{color:var(--side);font-weight:650}
+.levelCount{font-family:var(--mono);font-size:12px;color:var(--mut);margin-right:auto}
+.multilevel #traceFoot{margin-top:2px;gap:8px 16px}
+.export-flow.control{height:31px;font-size:12px;white-space:nowrap;gap:5px}
+.export-flow.control .ic{width:14px;height:14px}
+.multilevel .more-links{font-size:12px;text-decoration:none}
+.multilevel .more-links:hover{text-decoration:underline}
+#overview.expanded.multilevel #multiView{display:flex;flex-direction:column;flex:1}
+#overview.expanded.multilevel #multiFrame{flex:1;min-height:330px}
+#overview.expanded.multilevel #multiPort{height:auto;position:absolute;inset:0}
+#overview.expanded.multilevel #traceBar,#overview.expanded.multilevel #traceFoot{flex:none}
+@container (max-width:1030px){
+ .map-top .tip{display:none}
+ #depthControls{gap:10px}
+ .multi-tools{gap:9px}
+ .levelPresets button{padding:0 8px;font-size:12px}
+ .zoomset button:nth-child(n+4){padding-inline:7px}
+ .zoomset button,.depthStep button{width:29px}
+ .depthField{gap:6px}
+ .flow-node{padding-inline:10px}
+ .flow-node strong{font-size:13.5px}
+ .flow-node.focus strong{font-size:14px}
+}
+@container (max-width:885px){
+ #multiView{position:relative}
+ .multi-tools{padding-top:6px}
+ .zoomset{margin-left:auto}
+ .multilevel #traceBar{padding:10px 0}
+ .multilevel .sides{display:none}
+ .levelCount{margin:0}
+ #pathReader{align-items:flex-start;gap:7px}
+ .route-title{padding-top:5px}
+ .flow-node{border-radius:10px}
+}
+@container (max-width:759px){
+ .map-mode button{padding:0 9px;font-size:12.5px}
+ .map-top .map-ops .ic{width:14px}
+ #centerPicker{width:100%;grid-column:1;grid-row:1;max-width:255px;min-width:0;font-size:14px}
+ .trace-back:not(:disabled)+#centerPicker{margin-left:38px;width:calc(100% - 38px)}
+ .multilevel #traceBar{padding-block:2px 7px;border-top:0;gap:8px}
+ .multilevel #traceBar .trace-back{top:3px}
+ .multilevel .trace-detail{grid-column:2;grid-row:2}
+ #depthControls{justify-content:space-between;width:100%;gap:7px}
+ .depthStep button{width:34px;height:35px}
+ .depthStep select{height:35px;min-width:59px}
+ .zoomset{margin-left:0}
+ .multi-tools{padding:3px 0 10px;gap:8px;justify-content:space-between}
+ .zoomset button{height:32px}
+ .levelPresets button{height:33px}
+ .multilevel .trace-key{gap:10px}
+ #multiPort{height:clamp(315px,var(--ideal),min(82dvh,714px))}
+ #pathReader{display:block;min-height:0;padding:9px 0}
+ .route-title{padding:0;margin-bottom:6px}
+ .flow-node{gap:5px;padding:8px 10px}
+ .flow-node strong,.flow-node.focus strong{font-size:13px}
+ .flow-meta time{font-size:12px}
+ .chain{gap:2px 0}
+ .path-stop{font-size:12px}
+ .multilevel #traceFoot{padding-block:9px;justify-content:space-between;gap:6px 8px}
+ .multilevel .levelCount{font-size:11px}
+}
+@container (max-width:610px){
+ #depthControls{display:contents}
+ .multi-tools{display:grid;grid-template-columns:auto 1fr auto}
+ .depthField.pre{grid-column:1/3;grid-row:1;justify-self:start}
+ .depthField.post{grid-column:2/4;grid-row:1;justify-self:end}
+ .levelPresets{grid-column:1;grid-row:2}
+ .zoomset{grid-column:2/4;grid-row:2;justify-self:end}
+ .map-heading #about span,.map-mode button .ic{display:none}
+ #about{background:none;padding:0}
+ .map-mode button{font-size:12px}
+ .depthStep select{min-width:56px;padding-left:4px;font-size:12px}
+}
+@container (max-width:480px){
+ #overview .map-top{flex-wrap:wrap;gap:9px 5px}
+ .map-top .map-heading h2{font-size:14px}
+ .map-mode button{padding-inline:7px}
+ .map-top .map-ops{gap:6px}
+ .zoomset button:nth-child(n+4){font-size:0;gap:0;width:30px;padding:0}
+ .zoomset button{width:26px}
+ #zoomValue{width:42px;font-size:12px}
+ .levelPresets{gap:3px}
+ .levelPresets button{padding:0 6px;font-size:11.5px}
+ .depthField{gap:5px}
+ .depthStep button{width:27px}
+ .depthStep select{min-width:49px}
+ .depthField label{font-size:12px}
+}
+@container (max-width:380px){
+ .map-top{flex-wrap:wrap;gap:8px}
+ .map-top .map-ops{width:100%;justify-content:space-between}
+ .map-mode{flex:1}
+ .map-mode button{flex:1;padding:0 4px}
+ .map-top .map-heading h2{font-size:16px}
+ .map-top .map-heading #about{display:inline-flex}
+ .map-top .map-heading #about span{display:inline}
+ .depthStep select{padding-left:2px}
+ .depthField{gap:3px}
+ .depthStep button{width:25px}
+ .depthStep select{min-width:44px}
+ .multilevel #traceFoot{justify-content:center}
+ .multilevel #traceFoot .levelCount{font-size:11px}
+}
+@container (max-width:303px){
+ .multi-tools{grid-template-columns:1fr 1fr;gap:6px}
+ .depthField.pre,.depthField.post{grid-column:auto;grid-row:auto;flex-direction:column;gap:4px;justify-self:stretch}
+ .depthField .depthStep{justify-content:space-between;width:100%}
+ .depthStep button{width:32px}
+ .levelPresets{grid-column:1;grid-row:2}
+ .zoomset{grid-column:2;grid-row:2}
+ .zoomset button{width:24px}
+ .zoomset button:nth-child(n+4){width:27px}
+ .levelPresets button{padding:0 4px}
+ .depthField .depthStep select{min-width:44px}
+ #zoomValue{width:34px;font-size:11px}
+}
