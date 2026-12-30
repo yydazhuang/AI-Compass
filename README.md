@@ -1,63 +1,70 @@
 # AI Compass
 
-一张可以沿着技术关系阅读的中文 AI 时间线。选一个节点，向前查它借鉴了哪些方法，向后看哪些工作采用了它。也可以选定两个端点，把多条路线画在同一张图上，对照每一步的问题、方法、局限和原文。
+Explore the history of artificial intelligence through **120 milestones**, **210 connections** and **161 sources**, from early neural networks to coding agents. Follow a learning path, trace a technique back to its foundations or compare approaches to the same problem.
 
-**1943–2026**　·　**120 个节点**　·　**210 条关系**　·　**161 份资料**　·　**8 条学习路径**
+[**Download the interactive timeline**](https://github.com/yydazhuang/AI-Compass/raw/refs/heads/main/index.html) · [Study guide](docs/learning-guide.md) · [Full-size timeline](docs/timeline.png) · [Example comparison](docs/node-comparison.md)
 
-[离线互动版](./index.html)　·　[学习手册](./docs/AI学习手册.md)　·　[高清时间线](./docs/AI技术演进全景.png)　·　[技术对比示例](./docs/CoT-RAG-ReAct-SWE-agent-横向对比.md)
+![Three paths from Transformer to SWE-agent, with shared milestones, forks and merges](docs/preview.png)
 
-## 开始使用
+## Getting started
 
-打开仓库中的 [index.html](./index.html)，点击 **Download raw file** 下载原文件，再用浏览器打开。也可以从 **Code → Download ZIP** 下载整个项目，解压后双击 `index.html`。
+1. Download [index.html](index.html) with GitHub’s **Download raw file** button, then open the saved file in a browser. The graph, study notes, quizzes and exports work offline. Opening original sources requires internet access.
+2. The app starts in **English**. Use the globe menu in the header to switch to **Simplified Chinese**. Your browser remembers the language, bookmarks, study progress and comparison list when local storage is available.
+3. Hover over a node for a preview. Click to trace its connections and click again for details, a self-check and source links. On a phone, tap the nodes and swipe across the timeline.
 
-时间线、检索、对比和自测都能离线使用。查阅外部论文与技术博客时需要联网。收藏、学习进度、主题偏好和对比选择保存在当前浏览器中。
+Use **Learning paths** for eight guided sequences with exercises. Open **Library** to filter by field, era or source type. Search accepts English and Chinese topic names in either language.
 
-![从 Transformer 到 SWE-agent 的三条路线，共用节点合并，分叉点和汇合点在图中标出](./docs/preview.png)
+## Follow a question
 
-## 试读一条路线
+**How did a language model become a tool for fixing bugs?** Open **Paths**, choose **Transformer** as the start and **SWE-agent** as the end. The default example offers three perspectives.
 
-1. 打开 **两点路径**，选择 **Transformer** 和 **SWE-agent**。
-2. 进入 **合并对比**。悬停字母 A、B、C 可高亮整条路线，点击图例可锁定路线并切换下方精读材料。
-3. 点 **GPT-3** 的分叉标记，比较引导模型推理与验证代码行为分别能解决什么问题。再点 **SWE-agent** 的汇合标记，区分智能体的行动方法和用于评测它的任务集。
-4. 打开 **节点对比**，或在图上启用 **勾选对比**，选择 CoT、RAG、ReAct 和 SWE-agent。表格用同一个代码修复案例展示它们的分工。
-
-| 想弄明白的问题 | 对应视图 | 可直接阅读的示例 |
+| Path | What to look for | Reading |
 | --- | --- | --- |
-| 不同方向各自经历了哪些变化？ | 时间轴 | [七条技术主线](./docs/AI技术演进全景.png) |
-| ReAct 的推理和行动从哪里来？ | 相邻关系、多级脉络 | [主线](./docs/ReAct技术脉络.svg) · [扩展关联](./docs/ReAct完整关联.svg) |
-| 怎样从语言模型读到编程智能体？ | 两点路径 | [路径图](./docs/Transformer到SWE-agent.svg) · [逐节点精读](./docs/Transformer到SWE-agent.md) |
-| 各条路线在哪里分开，又在哪里汇合？ | 合并对比 | [合并图](./docs/Transformer到SWE-agent-多路线对比.svg) · [分叉点示例](./docs/Transformer分叉点-路线对比.png) · [对比笔记](./docs/Transformer到SWE-agent-多路线对比.md) |
-| CoT、RAG、ReAct 与 SWE-agent 能怎样配合？ | 节点对比、两两关系 | [对比表](./docs/CoT-RAG-ReAct-SWE-agent-横向对比.png) · [矢量图](./docs/CoT-RAG-ReAct-SWE-agent-横向对比.svg) · [六组关系](./docs/CoT-RAG-ReAct-SWE-agent-横向对比.md) |
+| GPT → GPT-2 → GPT-3 → CoT → ReAct | How intermediate steps, actions and observations guide a repair | [Step-by-step notes](docs/transformer-to-swe-agent.md) |
+| BERT → RAG → ReAct | How retrieval provides evidence and an agent decides when to use it | [Merged paths](docs/path-comparison.svg) |
+| GPT-3 → HumanEval → SWE-bench | How tests move from isolated functions to real repositories | [Path comparison](docs/path-comparison.md) |
 
-## 如何读图
+Hover over a colored line to trace one path, or over a shared node to see every path through it. Select **Fork** or **Merge** to examine methods, strengths, limitations, applications and sources side by side.
 
-- **实线**表示技术采用或演进。**虚线**表示评测或对读，只说明有学习上的联系，不能据此推断直接继承。
-- 时间轴按历史阶段等宽排列。节点年份以对应事件、论文或预印本公开时间为准，距离不表示实际经过的年数。
-- 多级脉络分别控制前置和后续层数。两点之间有多条路线时，可以自选 2–6 条同屏比较。没有单向演进链时，界面会标出跨分支对读。
-- 这份选编的资料截止日为 **2026 年 12 月 29 日**。研究结论、产品发布与工程经验按来源类型区分。涉及模型成绩时，应回到原文核对任务版本、运行环境与预算。
+| Explore | Try this | Example |
+| --- | --- | --- |
+| Neighbors | Inspect the reason for each incoming or outgoing connection. | [ReAct notes](docs/learning-guide.md#n-react) |
+| Lineage | Focus on ReAct, select **Technical links only** and set earlier depth to 5 and later depth to 1. | [Technical lineage](docs/react-lineage.svg) · [All links](docs/react-all.svg) |
+| Paths | Compare two to six routes, or choose **Single path** to read each contribution in order. | [Path diagram](docs/transformer-to-swe-agent.svg) · [Branch comparison](docs/branches.png) |
+| Compare | Turn on **Select nodes** and pick CoT, RAG, ReAct and SWE-agent, or load the example from **Compare**. | [Screenshot](docs/node-comparison.png) · [Study sheet](docs/node-comparison.svg) |
 
-## 本地构建与测试
+Export diagrams as SVG and study notes as Markdown in the active language. Press `/` to search, the arrow keys to move between open milestones and `Esc` to close a dialog.
 
-直接阅读无需安装依赖。修改源码后，可在仓库根目录使用 Node.js 运行以下命令。项目已在 Node.js 24 上验证。
+## Reading the evidence
+
+- **Solid arrows** point from earlier work to a later use or extension. **Dashed arrows** show an evaluation or a comparison worth studying. A dashed connection alone does not establish technical inheritance.
+- The timeline uses equal-width eras. Events appear in chronological order within each field. Use the printed dates to measure elapsed time.
+- The collection covers public work through **December 29, 2026**. Dates refer to events, releases or first public papers. Some entries have only a year. Follow the original sources for experimental conditions, especially for preprints and vendor results.
+- External papers, tutorials and blogs remain in their original languages. The English library labels Chinese-language tutorials. Bookmarks and progress are local to the browser and may be unavailable after moving the file or clearing browser data.
+
+## Build and test
+
+The standalone HTML needs no package installation. To rebuild after editing the sources, use Node.js (tested with Node 24).
 
 ```sh
 node build.mjs
 npm test
 ```
 
-构建脚本将页面、样式、交互逻辑和资料合并为一个离线文件，并重新生成 `docs/` 下的学习手册和示例 SVG、Markdown。测试覆盖关系方向、路径查找、多路线合并、分叉与汇合、节点对比。
+The build generates `index.html`, the study guide and the Markdown and SVG examples in `docs/`. Tests cover language parity, graph depth, directed paths, merged routes, junctions and pairwise comparisons. To refresh the PNGs, install Playwright locally, ensure Chrome is available and run `npm run poster` and `npm run previews`.
 
-如需重新生成高清全景 PNG，在本机有 Chrome 的环境中安装可选的 Playwright，再运行 `npm run poster`。其余 PNG 是界面示例截图。
+For a specific starting view, append `?lang=en#route=tr&to=sweagent` or `?lang=zh-CN#multi=react&pre=5&post=1&direct=1` to the URL of your local or hosted copy. An explicit language in the URL takes precedence over the saved choice.
 
-## 维护资料
+## Maintaining the collection
 
-| 文件 | 内容 |
+| Source | Contents |
 | --- | --- |
-| `src/01-foundations.txt` 至 `src/04-frontier.txt` | 节点、说明、自测题与关联阅读 |
-| `src/sources.txt` | 论文、项目、技术报告、教程与博客的题录和原文链接 |
-| `src/relations.txt` | 关系起点、终点、类型与依据 |
-| `src/steps.txt`、`src/tradeoffs.txt` | 核心原理、问题、改进、优势、局限和应用 |
-| `src/guide.mjs` | 技术主线、历史阶段、学习路径和搜索别名 |
-| `src/page.html`、`src/*.js`、`src/*.css`、`src/*.mjs` | 页面模板、交互、样式、图算法与导出逻辑 |
+| `src/01-foundations.txt` through `src/04-frontier.txt` | Milestone IDs, dates via references, Chinese notes, questions and related reading |
+| `src/sources.txt` | Bibliography, source types and original URLs |
+| `src/relations.txt`, `src/steps.txt` and `src/tradeoffs.txt` | Directed links, contributions, trade-offs and use cases |
+| `src/guide.mjs` | Fields, eras, learning paths and search aliases |
+| `src/en/` | English milestones, relationship explanations, branch comparisons, guide and interface labels |
+| `src/localize.mjs` and `src/publish.mjs` | Bilingual build and English study materials |
+| `src/page.html`, styles and graph modules | Layout, interaction, algorithms and exports |
 
-新增技术时，请同步补充来源、问题与改进、适用条件和至少一条有依据的关系。构建时会检查引用、重复连接、时间顺序和孤立节点。外部论文和文章的权利归原作者或出版方所有。
+Keep milestone IDs stable across languages. For each addition, provide a primary source, a problem, a contribution, a self-check, trade-offs and at least one supported connection. The build checks references, translations, duplicate edges, chronology and connectivity. Linked works remain with their respective authors or publishers.

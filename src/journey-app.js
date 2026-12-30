@@ -130,7 +130,7 @@ function renderJourney(){
  const pure=path&&!path.context&&mode==='forward'
  const summary=$('#journeySummary')
  const paperCount=trip.steps.filter(s=>s.source.type==='论文').length
- const docs=paperCount===trip.steps.length?paperCount+' 篇论文':trip.steps.length+' 份原文'+(paperCount?'（含 '+paperCount+' 篇论文）':'')
+ const docs=paperCount===trip.steps.length?paperCount+unit(paperCount,' 篇论文'):trip.steps.length+unit(trip.steps.length,' 份原文')+(paperCount?'（含 '+paperCount+unit(paperCount,' 篇论文')+'）':'')
  const details=path&&path.ids.length>1?`<span>${path.ids.length} 个节点</span><i></i><span>${docs}</span>${result.total>1?`<i></i><span>${result.total>result.paths.length?'列出前 '+result.paths.length+' 条 / ':''}共 ${result.total} 条路线</span>`:''}`:''
  summary.innerHTML=`<div class="journey-type"><b class="${pure?'pure':''}">${journeyType(mode,path)}</b>${details}</div>
   ${routeMenu()}<span class="j-description">${pure?'悬停预览 · 点击节点跳到问题、改进与原文':journeyExplanation(mode,path)}</span>`

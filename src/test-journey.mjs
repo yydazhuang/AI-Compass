@@ -5,7 +5,7 @@ import {indexRelations} from './depth.mjs'
 import {resolveJourney,journeySteps,journeyMarkdown} from './journey.mjs'
 import {journeySVG} from './journey-export.mjs'
 const page=readFileSync(new URL('../index.html',import.meta.url),'utf8')
-const {events,relations,refs}=JSON.parse(page.split('id="content">')[1].split('</script>')[0])
+const {events,relations,refs}=JSON.parse(page.split('id="content-zh">')[1].split('</script>')[0])
 const E=Object.fromEntries(events.map(e=>[e.id,e]))
 const net=indexRelations(events,relations)
 const totals={same:0,forward:0,reverse:0,compare:0}

@@ -10,12 +10,13 @@ import {comparisonSVG,comparisonMarkdown,bundleStyles} from './src/compare-expor
 import {nodeTable,exampleNodes,nodeTableMarkdown} from './src/node-table.mjs'
 import {renderStudySheet} from './src/node-sheet.mjs'
 import assert from 'node:assert/strict'
+import {englishData,englishModules,bilingualPage} from './src/localize.mjs'
+import {publish} from './src/publish.mjs'
 process.chdir(fileURLToPath(new URL('.',import.meta.url)))
 mkdirSync('docs',{recursive:true})
 // Keep existing local bookmarks working. A fresh clone needs just one copy.
 function write(name,content,encoding){
-  const output=name.endsWith('.html')?'index.html':'docs/'+name
-  save(output,content,encoding)
+  if(name.endsWith('.html'))save('index.html',content,encoding)
   if(existsSync(name))save(name,content,encoding)
 }
 const src = name=>read('src/'+name,'utf8').replaceAll('\r','')
@@ -133,13 +134,15 @@ for(const [i,c] of chapters.entries()){
   }
 }
 write('AI学习手册.md',lines.join('\n'),'utf8')
-if(process.argv.includes('--data'))process.exit(0)
-const styles=['layout.css','relations.css','multilevel.css','journey.css','compare.css','junction.css','node-table.css'].map(src).concat(bundleStyles).join('\n')
-const graphCode=['node-table.mjs','node-sheet.mjs','depth.mjs','relations.js','lineage-export.mjs','multilevel.js','journey.mjs','journey-export.mjs','compare.mjs','junctions.mjs','compare-export.mjs','journey-app.js','compare-app.js','junction-app.js','node-table-app.js']
+const styles=['layout.css','relations.css','multilevel.css','journey.css','compare.css','junction.css','node-table.css','language.css'].map(src).concat(bundleStyles).join('\n')
+const modules=['node-table.mjs','node-sheet.mjs','depth.mjs','relations.js','lineage-export.mjs','multilevel.js','journey.mjs','journey-export.mjs','compare.mjs','junctions.mjs','compare-export.mjs','journey-app.js','compare-app.js','junction-app.js','node-table-app.js']
+const bundle=list=>list
   .map(name=>src(name).replace(/^import .* from '\.\/(?:depth|journey|compare|junctions|node-table|guide)\.mjs'$/gm,'').replace(/^export /gm,'')).join('\n')
-const page=src('page.html').replaceAll('{{projectName}}',projectName).replace('/*STYLE*/',()=>styles)
-  .replace('/*DATA*/',()=>JSON.stringify(data).replaceAll('<','\\u003c'))
-  .replace('/*LOGIC*/',()=>src('app.js').replace('/*RELATIONS*/',()=>graphCode))
+const en=englishData(data)
+publish(en,await englishModules(bundle(modules.filter(name=>name.endsWith('.mjs'))),projectName))
+if(process.argv.includes('--data'))process.exit(0)
+const page=bilingualPage(src('page.html'),styles,
+  src('app.js').replace('/*RELATIONS*/',()=>bundle(modules)),data,en).replaceAll('{{projectName}}',projectName)
 assert(page.includes('<!doctype html>')&&page.includes('Senior SWE-bench')&&!page.includes('/*DATA*/'))
 write(output+'.html',page,'utf8')
 console.log('index.html',Buffer.byteLength(page)+' bytes')

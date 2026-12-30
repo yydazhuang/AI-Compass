@@ -9,7 +9,7 @@ function downloadLineage(){
  const svg=renderLineageSVG(copy)
  const link=document.createElement('a')
  link.href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}))
- link.download=E[trace.id].short+'-技术脉络-前'+copy.sides.pre.depth+'后'+copy.sides.post.depth+'.svg'
+ link.download=E[trace.id].short+'-技术脉络-前'+copy.sides.pre.depth+'-后续-'+copy.sides.post.depth+'.svg'
  document.body.appendChild(link)
  link.click()
  link.remove()
@@ -61,7 +61,7 @@ function controls(){
  const legend=`<span><i class="solidLine"></i>采用或演进</span>${levelGraph.strict?'':'<span><i class="dashLine"></i>评测或对读</span>'}`
  const extra=levelGraph.strict&&network.get(trace.id).some(l=>!l.solid&&levelGraph.sides[l.side].max<=1)
  const hint=extra?'<button data-range="mixed" class="more-links">含评测与对读，查看更多分支</button>':'<span class="trail">拖动平移 · 点击连线看原因 · 点击节点换中心</span>'
- traceFoot.innerHTML=`<div class="trace-key">${legend}<button data-act="about" aria-label="多级脉络说明">${I('info')}</button></div><span class="levelCount" aria-live="polite">${levelGraph.nodes.size} 个节点 · ${levelGraph.edges.length} 条连线</span>${hint}<button class="control export-flow" data-export="flow" title="导出所有已展开的节点和连线">${I('down')}导出全图 SVG</button>`
+ traceFoot.innerHTML=`<div class="trace-key">${legend}<button data-act="about" aria-label="多级脉络说明">${I('info')}</button></div><span class="levelCount" aria-live="polite">${levelGraph.nodes.size}${unit(levelGraph.nodes.size,' 个节点')} · ${levelGraph.edges.length}${unit(levelGraph.edges.length,' 条连线')}</span>${hint}<button class="control export-flow" data-export="flow" title="导出所有已展开的节点和连线">${I('down')}导出全图 SVG</button>`
 }
 function renderLevels(){
  levelGraph=collectLineage(trace.id,network,E,levelChoice,multiOnly())
@@ -226,7 +226,7 @@ function flowTip(ref,edge,ev){
  peek.className='theme'
  peek.style.cssText=link?'':color(v.event.t)
  peek.innerHTML=link?`<div class="whyTip ${link.side}"><b>${link.kind} · ${esc(edgeLabel(link))}</b>${esc(link.why)}</div><span class="muted">点击固定这条关系的说明</span>`:
-   `<div class="hrow"><time>${date(v.event)}</time>${chip(v.event.t)}</div><h3>${esc(v.event.short)}</h3><p>${esc(v.event.summary)}</p><div class="tail">${v===levelGraph.center?'当前中心 · 点击查看详情':(v.side==='pre'?'前置':'后续')+'第 '+v.depth+' 层 · 点击设为中心'}</div>`
+   `<div class="hrow"><time>${date(v.event)}</time>${chip(v.event.t)}</div><h3>${esc(v.event.short)}</h3><p>${esc(v.event.summary)}</p><div class="tail">${v===levelGraph.center?'当前中心 · 点击查看详情':(v.side==='pre'?'前置':'后续')+' · 第 '+v.depth+' 层 · 点击设为中心'}</div>`
  hovered=ref;peek.hidden=false
  const box=peek.getBoundingClientRect()
  const upper=y-box.height-12,lower=(link?ev.clientY:r.bottom)+12

@@ -1,0 +1,151 @@
+{
+  "note": "Dates refer to the public paper, preprint, event or release. Some entries are dated only to the year. Sources also include later tutorials and reviews. Eras have equal width and events are spaced in order within each field. Horizontal lines group topics and imply neither causation nor duration. Papers are listed by first author where appropriate. Check experimental conditions before comparing vendor claims or preprints.",
+  "relationNote": "Solid arrows indicate technical use or extension. Dashed arrows mark evaluations or comparisons. Arrows point forward in time. A comparison suggests reading two works together without assuming one derives from the other.",
+  "themes": {
+    "m": "Machine learning",
+    "n": "Neural networks",
+    "r": "Reinforcement learning",
+    "l": "Language models",
+    "g": "Vision & generation",
+    "a": "Agents",
+    "b": "Evaluation"
+  },
+  "chapters": [
+    [
+      "Logic and learning",
+      "Can machines exhibit intelligence? Researchers encoded knowledge as rules and explored ways for machines to learn from experience."
+    ],
+    [
+      "Statistical learning and neural networks",
+      "How do classifiers learn boundaries? Compare decision trees, support vector machines and neural networks, then explore decisions with delayed rewards."
+    ],
+    [
+      "Deep learning breakthroughs",
+      "Larger datasets, parallel computing and easier optimization transformed image recognition, translation and game playing."
+    ],
+    [
+      "Transformers and pretraining",
+      "Attention changed sequence processing. Pretraining, retrieval and examples in context became complementary tools."
+    ],
+    [
+      "Generation and instruction alignment",
+      "Models learned to connect images with language, follow instructions and use feedback from the environment to decide what to do next."
+    ],
+    [
+      "Tools and reasoning",
+      "Coding tasks grew from writing one function to understanding a repository, editing code and verifying the result."
+    ],
+    [
+      "Reasoning and long tasks",
+      "How should extra inference time be spent? When work spans many sessions, handoffs, tools and reliable checks matter too."
+    ],
+    [
+      "Efficiency and evaluation",
+      "Long context, parallel tools and local inference address different costs. Comparing capabilities also requires auditing tasks and graders."
+    ]
+  ],
+  "routes": [
+    [
+      "An introduction to AI",
+      "Follow the path from a trainable neuron to a coding agent. Distinguish training methods, tools for using a model and ways to evaluate it.",
+      "Diagram a bug fix. Label the model, repository, tools, observations and tests. Which steps update the model’s weights?"
+    ],
+    [
+      "Machine learning basics",
+      "Compare assumptions about similarity, decision boundaries and trees using one labeled dataset.",
+      "Hold out a test set, then train a nearest-neighbor model and a decision tree. Change only the feature scales and compare predictions."
+    ],
+    [
+      "Neural networks and LLMs",
+      "Follow gradients through a network, see how attention organizes context, then compare pretraining, retrieval and tuning.",
+      "Draw which tokens BERT and GPT can access in the same sentence. Explain which components RAG and LoRA change."
+    ],
+    [
+      "RL and reasoning",
+      "Start with states, actions and returns. Move on to value learning, policy gradients, preferences and verifiable rewards.",
+      "Write a Q-learning update. Compare the training data, objectives and sources of feedback for PPO, DPO and GRPO."
+    ],
+    [
+      "From ReAct to coding agents",
+      "Follow one task through prompting, retrieval, tool interfaces, working memory and automated checks.",
+      "Choose a familiar problem. Record three cycles of gathering evidence, acting and checking results. Specify when to stop or hand off to a person."
+    ],
+    [
+      "Understanding SWE-bench",
+      "Trace code evaluation from individual functions to repository repair, long tasks, test quality and open-ended requirements.",
+      "Design two different patches with equivalent behavior. Do the tests accept both? Document tasks, model, tools, attempts and time limits for a fair comparison."
+    ],
+    [
+      "Generation and multimodality",
+      "Move from local image features to image-text alignment. Compare generation, video understanding and control.",
+      "Design classification, retrieval, captioning and editing tasks for one photo. Compare inputs, outputs and appropriate checks."
+    ],
+    [
+      "Recent research",
+      "Read papers, engineering posts and system cards from 2025 and 2026. Separate training changes from tooling and evaluation choices.",
+      "Trace two announcements back to papers or system cards. Record one verifiable result, its control conditions and an untested inference."
+    ]
+  ],
+  "sources": {
+    "den": [
+      "Edward Feigenbaum",
+      "Stanford Oral History · DENDRAL Original 1965"
+    ],
+    "ver": [
+      "OpenAI and the SWE-bench team",
+      "Introducing SWE-bench Verified"
+    ],
+    "intro": [
+      "Sutton and Barto",
+      "Reinforcement Learning: An Introduction · 2nd edition"
+    ],
+    "d2l": [
+      "Dive into Deep Learning",
+      "Forward Propagation, Backward Propagation, and Computational Graphs (Chinese)"
+    ],
+    "d2lt": [
+      "Dive into Deep Learning",
+      "Transformer Architecture and Implementation (Chinese)"
+    ],
+    "hrl": [
+      "Hands-on Reinforcement Learning",
+      "Temporal Difference Learning and Q-learning (Chinese)"
+    ],
+    "hug": [
+      "Hugging Face Agents Course",
+      "Thoughts and the ReAct Approach (Chinese)"
+    ],
+    "react": [
+      "Yao et al.",
+      "ReAct · Interactive trajectories and code"
+    ],
+    "actpaper": [
+      "Shunyu Yao et al.",
+      "ReAct · ICLR 2023 conference paper"
+    ],
+    "swepaper": [
+      "Carlos E. Jimenez et al.",
+      "SWE-bench · ICLR 2024 conference paper"
+    ],
+    "swe": [
+      "SWE-bench team",
+      "SWE-bench · Datasets, versions and FAQ"
+    ],
+    "repo": [
+      "SWE-bench team",
+      "SWE-bench · Evaluation code and instructions"
+    ],
+    "aci": [
+      "SWE-agent team",
+      "Agent-Computer Interface · Tool design"
+    ],
+    "r1repo": [
+      "DeepSeek",
+      "DeepSeek-R1 · Models, distillation and usage"
+    ],
+    "v3repo": [
+      "DeepSeek",
+      "DeepSeek-V3 · Architecture, weights and inference"
+    ]
+  }
+}

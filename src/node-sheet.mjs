@@ -5,7 +5,7 @@ import {tableTones,tableText} from './node-table.mjs'
 export function renderStudySheet(table){
  const {entries,pairs,fields,example}=table
  const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
- const W=1630,margin=44,stub=152,area=W-2*margin-stub
+ const W=1670,margin=44,stub=180,area=W-2*margin-stub
  const ink='#18333b',soft='#526b74',line='#d9e5e6',accent='#066b59'
  const parts=[]
  function txt(x,y,s,sz=18,fill=ink,bold=440,other=''){
@@ -68,13 +68,13 @@ export function renderStudySheet(table){
  }
  if(pairs.length&&entries.length<=6){
    parts.push(txt(margin,y+12,'两两关系',24,ink,670),
-     txt(margin+137,y+12,'实线表示技术采用或演进，虚线表示对读或评测。互补关系是学习建议。',16,soft))
+     txt(margin+287,y+12,'实线表示技术采用或演进，虚线表示对读或评测。互补关系是学习建议。',16,soft))
    y+=34
    for(const p of pairs){
-     const label=wrap(p.label,410,17),desc=wrap(p.why,965,17)
+     const label=wrap(p.label,340,17),desc=wrap(p.why,965,17)
      const h=25*Math.max(label.length,desc.length)+24
      parts.push(rule(margin,y,W-margin,y),txt(margin+12,y+29,p.kind,16,accent,620))
-     label.forEach((s,k)=>parts.push(txt(margin+108,y+29+k*25,s,17,ink,580)))
+     label.forEach((s,k)=>parts.push(txt(margin+184,y+29+k*25,s,17,ink,580)))
      desc.forEach((s,k)=>parts.push(txt(margin+551,y+29+k*25,s,17,soft)))
      y+=h
    }

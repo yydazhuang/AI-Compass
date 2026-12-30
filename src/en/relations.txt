@@ -1,0 +1,210 @@
+mp per|The perceptron adds a rule for learning threshold weights from classification errors.
+mp hop|Recurrent connections turn simple switches into associative memory.
+turing eliza|ELIZA illustrates why plausible conversation can be a misleading test of understanding.
+turing mmlu|Compare conversational judgment with scoring against an answer key.
+dart sam|Checkers made machine learning a question that could be tested through play.
+dart den|Expert systems put the proposal’s symbolic reasoning to work in a specific domain.
+sam blue|Compare learning a board evaluation with searching more positions on specialized hardware.
+sam td|Intermediate board values show how a later prediction can correct an earlier one.
+den watson|Compare rules written by experts with evidence gathered and ranked from documents.
+eliza watson|ELIZA rearranges input. Watson also searches for evidence to support an answer.
+eliza chat|Compare how templates and generative chat systems use conversation history.
+knn svm|Compare nearby examples with the support vectors closest to a boundary.
+knn rag|Both find similar items. RAG retrieves documents to inform an answer.
+light blue|Deep Blue shows how search strategies and hardware can manage combinatorial growth.
+light metr|Move beyond small demonstrations by measuring performance across tasks of varying difficulty.
+em vae|Compare iterative latent variable estimation with learning an approximate posterior.
+hop lstm|Compare memory stored in stable states with memory controlled by gates.
+tree rf|Randomize samples and features, then combine predictions from many decision trees.
+tree xgb|Each successive tree corrects errors in the current predictions.
+rf xgb|Compare independent votes with sequential corrections.
+rf tab|Use a random forest as a baseline to measure the effect of pretraining on tables.
+xgb tab|Compare boosted trees and in-context prediction on the same data splits.
+per svm|SVMs add a maximum-margin objective and can use kernels.
+per bp|Move from a single weight update rule to gradients for every layer.
+bp lenet|Propagate classification errors through convolutions to train features and the classifier together.
+bp lstm|Backpropagate through time using a memory path that helps gradients travel further.
+bp dbn|Layer-wise pretraining provides initial weights for networks that are hard to optimize.
+bp adam|Backpropagation computes gradients. Adam tracks their moving statistics to update weights.
+bp res|Residual shortcuts provide shorter paths for gradients.
+bp bengio|Next-word errors update both embeddings and network weights.
+bell td|Sample a reward and a next-state estimate to approximate the value recursion.
+bell q|Use the highest next-action value in an optimality target.
+td q|Bootstrap from the best next action instead of a state value.
+q dqn|A deep network estimates action values from pixels in place of a lookup table.
+q go|Compare choosing by action value with combining policy, value and search.
+rein ppo|Add a policy probability ratio and a clipped objective to policy gradients.
+rein pref|Human preferences can supply the reward signal needed for a policy gradient.
+blue go|Compare handcrafted position scores with learned policy and value estimates in search.
+lstm seq|Stacked LSTMs encode the input and generate the output.
+lstm att|Limited recurrent memory motivates reading multiple source positions dynamically.
+lstm mamba|Compare memory gates with selective state updates along a sequence.
+lenet alex|Keep shared local filters and scale training with deeper networks and GPUs.
+lenet gcn|Move from local aggregation on a pixel grid to aggregation over graph neighbors.
+bengio word|Simplify the computation needed to learn distributed representations from context.
+bengio gpt|Retain next-token prediction and use a decoder with a longer context.
+dbn gpt|Compare pretraining and adaptation across different objectives and architectures.
+img alex|ImageNet provides a common large-scale classification task for convolutional models.
+img res|The same recognition task measures the benefits of deeper residual networks.
+img vit|Classification results allow comparison between vision Transformers and convolutional networks.
+watson rag|Compare ranking answer candidates with generating an answer from retrieved evidence.
+alex dqn|Deep convolutions extract features from game frames before estimating action values.
+alex res|Shortcuts ease optimization as convolutional networks grow deeper.
+alex vit|Contrast local convolutional filters with global attention over patches.
+word bert|Replace one fixed vector per word with representations that depend on both sides.
+word rag|Vector similarity helps explain how retrieval matches questions to documents.
+dqn go|Both learn from interaction. AlphaGo also searches at decision time.
+vae gan|Compare reconstruction and distribution constraints with feedback from a discriminator.
+vae ldm|An autoencoder compresses images. One variant uses KL regularization.
+gan ddpm|Compare discriminator feedback with a sequence of denoising targets.
+gan roles|Both separate generation from evaluation, but agent iteration has a different training setup.
+att tr|Dynamic source alignment leads to self-attention between positions within a sequence.
+seq tr|Keep the encoder and decoder roles and replace recurrence with attention.
+adam tr|The original Transformer trains with Adam and learning-rate warmup.
+res tr|Residual connections surround attention and feed-forward sublayers.
+res clip|One family of CLIP image encoders uses modified ResNets.
+gcn tr|Compare aggregation along fixed edges with attention that learns weights between positions.
+go zero|Keep networks and tree search while learning from rules and self-play alone.
+go ttc|Searching before a move and verifying before an answer both spend compute at decision time.
+zero proof|Compare feedback from game outcomes with feedback from formal proof checkers.
+zero alphae|Compare how self-play and program search use automatic scoring.
+moe switch|Simplify sparse routing to select a single expert for each token.
+moe mix|Select two of eight feed-forward experts per token at each expert layer.
+moe v3|Sparse experts increase total capacity while limiting active computation per token.
+moe five|Compare token routing inside a layer with routing requests across a system.
+tr gpt|Use a causally masked decoder for autoregressive pretraining on general text.
+tr bert|Use a bidirectional Transformer encoder to learn contextual representations.
+tr vit|Treat image patches as tokens for a Transformer encoder.
+tr switch|Replace dense feed-forward layers with sparsely routed experts.
+tr flash|Reorder exact attention to reduce transfers of intermediate results to and from GPU memory.
+tr lora|Freeze pretrained weights and add low-rank updates to projections such as attention matrices.
+tr af|Attention updates sequence and pair representations.
+tr mamba|Compare direct access to past tokens with history retained in selective states.
+tr paged|Allocate the attention key-value cache in blocks during generation.
+pref instruct|Rank candidate responses, fit a reward model and optimize the generation policy.
+pref cai|A model supplies some preference feedback by applying written principles.
+pref dpo|Learn the policy directly from preferred and rejected answers.
+ppo instruct|PPO updates the language model policy using reward model scores.
+ppo grpo|Keep clipping and estimate advantages across answers to the same prompt to save critic costs.
+gpt gpt2|Scale autoregressive pretraining and test zero-shot transfer across tasks.
+bert rag|The original dense retriever uses BERT-based question and document encoders.
+gpt2 gpt3|Scale generative pretraining and supply examples in the prompt.
+scale chin|Reestimate how to split a fixed compute budget between parameters and training tokens.
+scale gpt3|Read few-shot results across model sizes alongside loss scaling trends.
+scale ttc|Compare spending more during training with spending more on a particular question.
+rag react|RAG supplies evidence. ReAct also decides when to act and how to use observations.
+rag ctx|Retrieve information on demand to make better use of a limited context window.
+gpt3 cot|Add intermediate steps to few-shot examples to test multistep reasoning.
+gpt3 instruct|Add demonstration tuning and preference optimization to GPT-3 family models.
+gpt3 lora|The LoRA paper tests low-rank adaptation on models including GPT-3.
+gpt3 humaneval|Move from completing text to testing generated functions with unit tests.
+gpt3 fm|Large-scale pretraining and few-shot adaptation illustrate the foundation model concept.
+ddpm ldm|Move iterative denoising from pixels into a compressed representation.
+mmlu humaneval|Compare multiple-choice scoring with executing programs to check behavior.
+mmlu gpt4|The GPT-4 report uses MMLU to assess knowledge across disciplines.
+vit clip|One CLIP variant trains a ViT image encoder alongside a text encoder.
+vit sora|Extend spatial patches to patches that also span time.
+switch mix|Compare routing a token to one expert with routing it to two.
+clip fm|Transferable image and text representations illustrate reuse across tasks.
+clip llava|Feed image features from a CLIP vision encoder into a language model.
+clip ldm|Compare image-text similarity with text conditioning during denoising.
+lora qlora|Quantize frozen base weights to save memory while training low-rank adapters.
+humaneval swe|Move from completing one function to fixing real issues across a repository.
+humaneval rlvr|Unit tests can score solutions and supply verifiable training rewards.
+humaneval codex|Compare the original Codex code model with a later system that works in an environment.
+fm tab|Transfer pretraining and adaptation to prediction on small tables.
+ldm sora|Extend diffusion to video using compressed space-time representations.
+cot react|Interleave reasoning with actions and let the resulting observations guide the next step.
+cot ttc|Move from one reasoning trace to budgeting for generation, verification and revision.
+instruct chat|Adapt demonstration and feedback training for multiturn conversations.
+instruct dpo|Compare explicit reward modeling and PPO with direct preference optimization.
+instruct cai|Compare human preferences with AI feedback guided by written principles.
+chin llama|Factor inference costs into model sizing alongside training compute and data.
+chin ttc|Compare the costs of more training tokens and more reasoning at inference.
+flash paged|Separate attention memory traffic from cache allocation during serving.
+flash ds4|Compare efficient memory access for exact attention with compression and sparse selection.
+react tool|Compare a prompted action loop with training a model to decide when to call tools.
+react reflex|Reflect on failed ReAct trajectories and carry lessons into the next attempt.
+react sweagent|Alternate reasoning, commands and observations in a repository using a dedicated editing interface.
+react agent|Use the reasoning and action loop to study how a model selects its next step.
+chat gpt4|Extend text dialogue to tasks that combine images and text.
+cai evals|Model-based graders require independent checks of criteria, bias and consistency.
+tool mcp|Separate learning when to call a tool from the protocol used to connect it.
+llama qlora|Train low-rank adapters on quantized LLaMA weights.
+llama llava|The original LLaVA uses a LLaMA-family language model through Vicuna.
+llama qwen|Compare training scale, adaptation and licenses across open-weight models.
+gpt4 llava|The original LLaVA uses GPT-4 to generate instructions from textual descriptions of images.
+gpt4 gem|Trace the move from visual question answering to multimodal input and developer tools.
+reflex ctx|Treat written reflections as history and decide what to retain for the next attempt.
+reflex long|Extend a failure log into progress records and reproducible handoffs across sessions.
+llava rt|Compare answering a visual instruction with outputting an executable robot action.
+llava q35|Compare connecting existing modules with starting joint multimodal training earlier.
+qlora tiny|Distinguish lower memory use during tuning from smaller model files at deployment.
+dpo grpo|Compare offline preference pairs with rewards from multiple samples for the same prompt.
+rt robot|Extend vision-language-action modeling to manipulation in real environments.
+paged tiny|Block allocation helps explain why local memory needs grow with context length.
+paged v3|Compare organizing a cache in blocks with compressing the representations being cached.
+swe sweagent|SWE-bench supplies repository tasks and tests. SWE-agent submits patches for scoring.
+swe ver|Human review selects 500 original tasks for the Verified subset.
+swe pro|A new collection of repository tasks tests longer engineering work.
+swe senior|Move from well-specified fixes to design and quality under incomplete requirements.
+swe metr|Relate task success to difficulty measured by human completion time.
+mamba ds4|Compare selective state with compressed attention for long sequences.
+mix v3|Compare expert granularity, load balancing and active parameters.
+grpo r1|Generate multiple answers per problem and use relative rewards to update the policy.
+grpo v3|V3 uses GRPO to estimate advantages from group scores during reinforcement learning.
+grpo rlvr|Separate the optimizer from the reward source. Group scores can come from automatic checks.
+sora live|Compare producing a coherent clip with perceiving a changing video stream in real time.
+os terminal|Both desktop and terminal tasks can be graded by inspecting the resulting environment.
+os evals|Files and application state provide concrete grading criteria for desktop tasks.
+os live|Contrast discrete screen observations with continuous screen input while speaking.
+sweagent codex|Compare a research agent’s tools with an isolated cloud coding workflow.
+sweagent harness|Extend code editing tools to repository documentation, automated checks and reviews.
+sweagent mcp|Compare an interface for one agent with a shared protocol for connecting tools to apps.
+proof rlvr|A proof checker supplies verifiable feedback. Updating the policy is a separate step.
+ttc o1|Read reasoning performance curves in terms of compute spent at inference.
+ttc qwen|Thinking and non-thinking modes illustrate different inference budgets.
+ttc rlvr|More samples change coverage. Match inference budgets when comparing training methods.
+ver codex|The Codex announcement reports Verified scores and explains which runs were excluded.
+ver audit|A later audit examines faulty tests and possible overlap with training data.
+ver pro|Verified is a subset of the original. Pro collects a separate set of longer tasks.
+o1 r1|Compare the evidence in an inference scaling report with a published multistage training recipe.
+o1 qwen|Move from measuring deeper reasoning to choosing a reasoning mode for a task.
+mcp agent|Distinguish how tools connect from who chooses the next tool.
+mcp ds41|Compare a connection protocol with scheduling independent calls in parallel.
+agent ctx|Specify which instructions, tools and evidence to retain at each model call.
+agent roles|Assign generation and evaluation to separate agents in an iterative workflow.
+agent evals|Check both execution traces and final outcomes for workflows and dynamic agents.
+v3 r1|The R1 family starts from DeepSeek-V3-Base and trains for reasoning.
+v3 ds4|Trace latent attention in V3 to compressed and sparse attention in V4.
+r1 rlvr|Distinguish one-shot accuracy from coverage across many samples in reasoning RL.
+r1 curriculum|Compare cold-start demonstrations with teacher examples chosen for current ability.
+metr pro|Use human time to estimate task difficulty separately from model runtime.
+metr long|Lower success on longer tasks motivates progress logs and explicit handoffs.
+rlvr curriculum|Use repeated samples to locate capability limits, then target guidance and RL.
+qwen q35|Trace Qwen3 reasoning modes into joint image, text and video modeling in Qwen3.5.
+qwen five|Compare manual mode selection with automatic request routing.
+alphae evals|Automated program evaluation illustrates the limits of agent graders.
+codex harness|Codex development practice incorporates repository constraints and executable feedback.
+codex roles|Compare independent parallel tasks with roles that review each other’s work.
+five six|Compare reports on model and system capabilities across releases in the same family.
+pro v2|Revise public Pro tasks and revalidate patches in clean environments.
+pro senior|Compare scoring goals under detailed Pro specifications and open-ended Senior requirements.
+ctx long|Turn context management into progress files, feature lists and cross-session handoffs.
+ctx ds41|Parallel tools return multiple results. Select which evidence the next call should see.
+gem helium|Compare multimodal capabilities and inference throughput across generations.
+long harness|Extend handoff practices to a repository designed to support ongoing agent work.
+long roles|Divide long-running work between a generator and an evaluator.
+long astra|Compare external work records with persistent task modes for continuity.
+evals terminal|Terminal tasks illustrate environment resets, grader design and timeouts.
+evals senior|Combine execution tests and model grading to examine correctness and engineering quality.
+terminal astra|Check the exact terminal benchmark version used on the release page.
+harness roles|Compare immediate feedback from the environment with independent review.
+q35 live|Separate understanding recorded video from receiving new frames while speaking.
+audit v2|Faulty tests and solution leakage motivate independent benchmark review.
+roles ds41|Distinguish multiple agents with separate roles from one agent calling tools in parallel.
+ds4 ds41|The later version also targets tool scheduling and end-to-end latency.
+six astra|A later family release focuses more on multimodal input and sustained execution.
+v2 senior|Compare revised fixed tests with tests generated for different solutions.
+astra opus|Evaluate these same-month releases using identical deliverables, tools and budgets.
+epoch tiny|Connect trends in on-device models to the requirements of one compressed model.

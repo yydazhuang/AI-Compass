@@ -5,7 +5,7 @@ import {exampleNodes,nodeTable,nodePair,nodeTableMarkdown,tableText} from './nod
 import {renderStudySheet} from './node-sheet.mjs'
 
 const html=readFileSync(new URL('../index.html',import.meta.url),'utf8')
-const {events,refs,relations}=JSON.parse(html.split('id="content">')[1].split('</script>')[0])
+const {events,refs,relations}=JSON.parse(html.split('id="content-zh">')[1].split('</script>')[0])
 const E=Object.fromEntries(events.map(e=>[e.id,e]))
 const index=indexRelations(events,relations)
 const table=ids=>nodeTable(ids,E,refs,index)

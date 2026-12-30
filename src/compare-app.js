@@ -60,7 +60,7 @@ function renderComparison(){
  setCompareColors()
  const {routes,nodes,shared}=cx.model
  const t=trip.result.total
- $('#journeySummary').innerHTML=`<div class="journey-type"><b class="pure">${cx.model.reverse?'逆向追溯':'多路线对比'}</b><span>${routes.length===t?t:routes.length+' / '+t} 条路线</span><i></i><span>${nodes.size} 个节点</span><i></i><span>${shared.length} 个共用</span><i></i><span>${cx.model.forks.length} 处分叉 · ${cx.model.merges.length} 处汇合</span></div>
+ $('#journeySummary').innerHTML=`<div class="journey-type"><b class="pure">${cx.model.reverse?'逆向追溯':'多路线对比'}</b><span>${routes.length===t?t:routes.length+' / '+t} 条路线</span><i></i><span>${nodes.size} 个节点</span><i></i><span>${shared.length} 个共用</span><i></i><span>${cx.model.forks.length}${unit(cx.model.forks.length,' 处分叉')} · ${cx.model.merges.length}${unit(cx.model.merges.length,' 处汇合')}</span></div>
  <div class="cx-actions">${t>2?'<button class="control" data-compare="choose">自选路线'+I('chevron')+'</button>':''}
  <button class="control" data-compare="fit" aria-label="适应全图或还原大小">${I('fit')}<span>适应全图</span></button></div>`
  cxLegend.innerHTML=`<button class="cx-all" data-compare="all" aria-pressed="true">全部</button>`+

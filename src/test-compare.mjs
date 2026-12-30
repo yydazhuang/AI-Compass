@@ -6,7 +6,7 @@ import {combineJourneys,layoutComparison} from './compare.mjs'
 import {comparisonMarkdown,comparisonSVG} from './compare-export.mjs'
 
 const page=readFileSync(new URL('../index.html',import.meta.url),'utf8')
-const {events,refs,relations}=JSON.parse(page.split('id="content">')[1].split('</script>')[0])
+const {events,refs,relations}=JSON.parse(page.split('id="content-zh">')[1].split('</script>')[0])
 const E=Object.fromEntries(events.map(e=>[e.id,e]))
 const network=indexRelations(events,relations)
 let merged=0,reviewed=0,layouts=0,most=0

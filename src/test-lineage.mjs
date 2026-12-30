@@ -5,7 +5,7 @@ import {collectLineage, indexRelations, positionLineage, studyRoute} from './dep
 import {renderLineageSVG} from './lineage-export.mjs'
 
 const page=readFileSync(new URL('../index.html',import.meta.url),'utf8')
-const {events,relations}=JSON.parse(page.split('id="content">')[1].split('</script>')[0])
+const {events,relations}=JSON.parse(page.split('id="content-zh">')[1].split('</script>')[0])
 const E=Object.fromEntries(events.map(e=>[e.id,e]))
 const network=indexRelations(events,relations)
 const graph=(id,pre,post,strict)=>collectLineage(id,network,E,{pre,post},strict)

@@ -43,8 +43,8 @@ export function journeySVG(steps,mode,path){
      rail.push(`<g><title>${esc(incoming.why)}</title>
       <path d="M79 ${previous+20} V${cy-20}" stroke="${linkColor}" stroke-width="2.2" fill="none" ${incoming.solid?'':'stroke-dasharray="6 5"'}/>
       <path d="M-6 0 0 9 6 0" fill="none" stroke="${linkColor}" stroke-width="2.6" transform="translate(79 ${rev?previous+36:cy-36}) rotate(${rev?180:0})"/>
-      <rect rx="6" x="49" y="${mid-16}" width="60" height="32" fill="${incoming.solid?'#e4f5ef':'#fbefdf'}"/>
-      ${txt(79,mid+5,incoming.kind,15,linkColor,600,'text-anchor="middle"')}</g>`)
+      <rect rx="6" x="31" y="${mid-16}" width="96" height="32" fill="${incoming.solid?'#e4f5ef':'#fbefdf'}"/>
+      ${txt(79,mid+5,incoming.kind,13,linkColor,600,'text-anchor="middle"')}</g>`)
    }
    marks.push(`<circle cx="79" cy="${cy}" r="19" fill="${isEnd?teal:'#ffffff'}" stroke="${teal}" stroke-width="2.2"/>`,txt(79,cy+6,String(i+1).padStart(2,'0'),16,isEnd?'#ffffff':teal,650,'text-anchor="middle"'))
    previous=cy
@@ -52,10 +52,10 @@ export function journeySVG(steps,mode,path){
      textBlock(126,cy+44,name,22,28,ink,680),txt(127,cy+73+(name.length-1)*28,e.tag,16,gray,540),
      textBlock(387,cy+5,questions,18,29),textBlock(836,cy+5,ideas,18,29),
      `<a href="${esc(source.url)}" target="_blank"><title>${esc(source.title)} · ${esc(source.by)}</title>
-      <rect x="387" y="${refTop-18}" width="53" height="25" rx="5" fill="#e9f1fc"/>
-      ${txt(413.5,refTop,source.type,14,'#315c93',640,'text-anchor="middle"')}
-      ${textBlock(454,refTop,titles,16,24,'#295c98',570)}
-      ${txt(454,refTop+24*titles.length,source.by+'　·　'+source.date,14,gray)}
+      <rect x="387" y="${refTop-18}" width="71" height="25" rx="5" fill="#e9f1fc"/>
+      ${txt(422.5,refTop,source.type,14,'#315c93',640,'text-anchor="middle"')}
+      ${textBlock(472,refTop,titles,16,24,'#295c98',570)}
+      ${txt(472,refTop+24*titles.length,source.by+'　·　'+source.date,14,gray)}
       <path d="M1415 ${refTop}l10-10m-10 0h10v10" stroke="#295c98" stroke-width="2" fill="none"/></a>`)
    top+=height
    parts.push(`<path d="M126 ${top}H1450" stroke="${line}"/>`)

@@ -72,6 +72,7 @@ const isPaper=s=>s.url.startsWith('https://arxiv.org/')
 const stamp=s=>isPaper(s)?'预印本':s.type
 const date=e=>e.date.replaceAll('-','.')
 const topics=[...new Set(Object.values(refs).map(r=>r.type))]
+function unit(n,label){return root.lang==='en'&&n===1?label.replace(/s$/,''):label}
 const mainKey=e=>norm([e.short,e.title,T[e.t].name,e.alias,e.date,e.t==='l'?'大语言模型LLM自然语言处理NLP':e.t==='r'?'RL':e.t==='a'?'Agent工具调用':e.t==='b'?'评测基准评估Benchmark':e.t==='g'?'多模态视觉生成':e.t==='m'?'机器学习ML':'神经网络深度学习DL'].join(' '))
 const refText=s=>norm([s.title,s.by,s.type,s.key,s.url].join(' '))
 const keys=Object.fromEntries(all.map(e=>[e.id,mainKey(e)])), corpus=Object.fromEntries(all.map(e=>[e.id,norm([keys[e.id],e.summary,e.detail,...e.ref.map(k=>refText(refs[k]))].join(' '))]))
@@ -272,8 +273,8 @@ function render(){
  for(const b of $$('[data-page]')){b.classList.toggle('on',b.dataset.page===p);if(b.dataset.page===p)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}
  const intro={
   map:['1943 — 2026','人工智能发展史',`<span><b>${all.length}</b> 个关键节点</span><i></i><span><b>${themes.length}</b> 条技术主线</span><i></i><span><b>${Object.keys(refs).length}</b> 份资料</span>`],
-  learn:['LEARNING PATHS','学习路径',`<span>已学完 <b>${done.size}</b> 个节点</span><i></i><span>按主题循序学习，进度在各路径间共享</span>`],
-  saved:['BOOKMARKS','我的收藏',`<span>已收藏 <b>${saved.size}</b> 个节点</span><i></i><span>${persistent?'收藏和进度保存在当前浏览器':'浏览器未开放本地存储，仅本次有效'}</span>`],
+  learn:['LEARNING PATHS','学习路径',`<span>已学完 <b>${done.size}</b>${unit(done.size,' 个节点')}</span><i></i><span>按主题循序学习，进度在各路径间共享</span>`],
+  saved:['BOOKMARKS','我的收藏',`<span>已收藏 <b>${saved.size}</b>${unit(saved.size,' 个节点')}</span><i></i><span>${persistent?'收藏和进度保存在当前浏览器':'浏览器未开放本地存储，仅本次有效'}</span>`],
   refs:['READING INDEX','资料库','<span>论文、报告、项目与技术博客</span><i></i><span>点击标题打开原文</span>']
  }[p]
  $('#intro').innerHTML=`<div class="eyebrow">${intro[0]}</div><h1>${intro[1]}</h1><div class="meta">${intro[2]}</div>`
@@ -308,7 +309,7 @@ function showTip(el,focus=false){
  const r=el.getBoundingClientRect(), x=el.classList.contains('dot')?r.left+r.width/2:Math.min(r.left+300,r.right-100)
  peek.className='theme'
  peek.style.cssText=color(e.t)
- peek.innerHTML=`<div class="hrow"><time>${date(e)}</time>${chip(e.t)}</div><h3>${e.short}</h3><p>${e.summary}</p><div class="tail"><span>${esc(refs[e.ref[0]].by)}</span><span class="flex">${e.ref.length} 份资料 ${I('right')}</span></div>`
+ peek.innerHTML=`<div class="hrow"><time>${date(e)}</time>${chip(e.t)}</div><h3>${e.short}</h3><p>${e.summary}</p><div class="tail"><span>${esc(refs[e.ref[0]].by)}</span><span class="flex">${e.ref.length}${unit(e.ref.length,' 份资料')} ${I('right')}</span></div>`
  if(el.classList.contains('dot'))appendReason(e)
  peek.hidden=false
  const rect=peek.getBoundingClientRect()
@@ -336,7 +337,7 @@ function detail(id,mode='start'){
  <article class="dscroll"><h2>${e.short}</h2><p class="subtitle">${e.title}</p><p>${e.summary}</p>${jumpButton(e)}<button data-bench="view" class="drawer-bn-num">${bench.ids.length?`查看对比 (${bench.ids.length})`:''}</button><p class="explain">${e.detail}</p>
  <details class="tradeNote"><summary>优势、局限与适用场景</summary><p><b>优势　</b>${esc(e.trade.strength)}</p><p><b>局限　</b>${esc(e.trade.limit)}</p><p><b>适用场景　</b>${esc(e.trade.scene)}</p></details>
  <div class="quiz"><div class="flex">${I('bulb')}想一想</div><p>${e.q}</p><details><summary>查看参考答案</summary><p>${e.a}</p></details></div>
- <h3>原文与延伸阅读<small>${e.ref.length} 份资料</small></h3><div>${e.ref.map(k=>source(refs[k],e)).join('')}</div>
+ <h3>原文与延伸阅读<small>${e.ref.length}${unit(e.ref.length,' 份资料')}</small></h3><div>${e.ref.map(k=>source(refs[k],e)).join('')}</div>
  ${readingLinks(e)}</article>
  <div class="dfooter">${mark(id)}<div class="flex"><button class="control" data-act="prev" ${i<=0?'disabled':''}>${I('left')}上一个</button><button class="control" data-act="next" ${i>=sequence.length-1?'disabled':''}>下一个${I('right')}</button></div></div>`
  if(!drawer.open)drawer.showModal()
@@ -468,11 +469,49 @@ document.addEventListener('scroll',()=>{hideTip();$('#up').hidden=scrollY<550},{
 window.addEventListener('blur',hideTip)
 drawer.addEventListener('close',()=>{if(!drawer.open){detailId='';drawer.replaceChildren();hideTip()}})
 window.addEventListener('resize',()=>{hideTip();place(true);drawBranches();responsive()})
-function responsive(){search.placeholder=innerWidth<365?'搜索':innerWidth<490?'搜索节点':'搜索技术、论文或作者'}
+function responsive(){search.placeholder=innerWidth<365?'搜索':innerWidth<490||root.lang==='en'&&search.offsetWidth<185?'搜索节点':'搜索技术、论文或作者'}
+// The URL carries graph selections. Save the other controls just for the
+// language change, scoped to this tab and file, then consume them once.
+const language=$('#language'), switchKey=storageKey+'switch:'+location.pathname
+language.value=root.lang
+language.addEventListener('change',()=>{
+ const next=language.value
+ const url=new URL(location.href)
+ url.searchParams.set('lang',next)
+ try{localStorage.setItem(storageKey+'language',next)}catch{}
+ try{
+   sessionStorage.setItem(switchKey,JSON.stringify({next,...state,kind:topics.indexOf(state.kind),
+     y:scrollY,x:scroller.scrollLeft,selecting:bench.selecting,ids:bench.ids,saved:[...saved],done:[...done]}))
+ }catch{}
+ location.replace(url.href)
+})
+let previous
+try{
+ const s=JSON.parse(sessionStorage.getItem(switchKey))
+ sessionStorage.removeItem(switchKey)
+ if(s&&s.next===root.lang&&['map','learn','saved','refs'].includes(s.page)){
+   state.page=s.page
+   state.t=Object.hasOwn(T,s.t)?s.t:''
+   state.era=Number.isInteger(s.era)&&chapters[s.era]?s.era:-1
+   state.query=search.value=String(s.query||'')
+   state.desc=!!s.desc
+   state.kind=topics[s.kind]||''
+   if(Number.isInteger(s.route)&&routes[s.route])state.route=s.route
+   for(const id of s.saved)if(Object.hasOwn(E,id))saved.add(id)
+   for(const id of s.done)if(Object.hasOwn(E,id))done.add(id)
+   bench.ids=s.ids.filter(id=>Object.hasOwn(E,id))
+   previous=s
+ }
+}catch{}
 responsive()
 makeChart()
 render()
 restoreTrace()
 initNodeCompare()
+if(previous?.selecting)setPicking(true)
+if(previous)requestAnimationFrame(()=>{
+ scroller.scrollLeft=previous.x
+ window.scrollTo({top:previous.y,behavior:'instant'})
+})
 document.fonts.ready.then(()=>{place(true);drawBranches()})
 })()

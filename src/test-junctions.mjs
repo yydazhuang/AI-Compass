@@ -6,7 +6,7 @@ import {resolveJourney} from './journey.mjs'
 import {combineJourneys} from './compare.mjs'
 import {junctionOptions, junctionStudy, junctionNotes} from './junctions.mjs'
 const page=readFileSync(new URL('../index.html',import.meta.url),'utf8')
-const {events,relations,refs}=JSON.parse(page.split('id="content">')[1].split('</script>')[0])
+const {events,relations,refs}=JSON.parse(page.split('id="content-zh">')[1].split('</script>')[0])
 const E=Object.fromEntries(events.map(e=>[e.id,e]))
 const net=indexRelations(events,relations)
 let count=0,dual=0,panels=0,columns=0

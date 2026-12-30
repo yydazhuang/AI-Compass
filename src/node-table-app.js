@@ -85,7 +85,7 @@ function toggleColumn(id){
  if(!network.has(id))return
  const had=bench.ids.includes(id)
  setColumns(had?bench.ids.filter(k=>k!==id):[...bench.ids,id])
- if(!bench.selecting&&!benchDialog.open&&!benchPicker.open&&!drawer.open)toast(had?'已移出对比':'已加入对比 · 共 '+bench.ids.length+' 个节点')
+ if(!bench.selecting&&!benchDialog.open&&!benchPicker.open&&!drawer.open)toast(had?'已移出对比':'已加入对比 · 共 '+bench.ids.length+unit(bench.ids.length,' 个节点'))
 }
 function benchStripHTML(){
  const n=bench.ids.length
@@ -99,7 +99,7 @@ function benchStripHTML(){
 function refreshBenchUI(){
  const n=bench.ids.length
  $('.bench-num').textContent=n||''
- $('#benchOpen').title=n?'查看已选的 '+n+' 个节点':'打开节点对比与四项示例'
+ $('#benchOpen').title=n?'查看已选的 '+n+unit(n,' 个节点'):'打开节点对比与四项示例'
  for(const box of $$('[data-compare-node]'))box.checked=bench.ids.includes(box.dataset.compareNode)
  for(const count of $$('.drawer-bn-num'))count.textContent=n?'查看对比 ('+n+')':''
  benchStrip.hidden=!bench.selecting
@@ -248,7 +248,7 @@ function renderPickerRows(){
  $('#bnResults').innerHTML=found.length?found.map(e=>`<label class="bn-result theme" style="${color(e.t)}">
    <input type="checkbox" data-compare-node="${e.id}" aria-label="选择 ${esc(e.short)}" ${bench.ids.includes(e.id)?'checked':''}>
    <span><strong>${esc(e.short)}</strong><small>${e.year} · ${esc(e.tag)}</small></span>${chip(e.t)}</label>`).join(''):'<div class="bn-empty">没有匹配的节点，请调整筛选条件。</div>'
- $('#bnFound').textContent='匹配 '+found.length+' 项'
+ $('#bnFound').textContent='匹配 '+found.length+' 个结果'
  $('#bnResults').scrollTop=0
 }
 function refreshPicker(){

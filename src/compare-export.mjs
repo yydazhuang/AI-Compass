@@ -90,7 +90,9 @@ export function drawBundle(model,layout,print=false){
      const fit=labelWidth(s)*font>available?` textLength="${available}" lengthAdjust="spacingAndGlyphs"`:''
      return `<text x="${inset}" class="cx-name" y="${titleY+k*(font+2)}" font-size="${font}" font-weight="650"${fit}>${esc(s)}</text>`
    }).join('')
-   const subline=showSub?`<text x="${inset}" class="cx-sub" y="${h-(print?10:9)}" font-size="${print?13.5:narrow?11:12}">${esc(sub)}</text>`:''
+   const subSize=print?13.5:narrow?11:12
+   const fitSub=labelWidth(sub)*subSize>w-2*inset?` textLength="${w-2*inset}" lengthAdjust="spacingAndGlyphs"`:''
+   const subline=showSub?`<text x="${inset}" class="cx-sub" y="${h-(print?10:9)}" font-size="${subSize}"${fitSub}>${esc(sub)}</text>`:''
    const mark=v.junction?junctionBadge(v,w,h,print):subline
    const xy=coords[j]
    return `<g class="cx-node cx-part cx-hit${isEnd?' cx-terminus':count>1?' cx-shared':' cx-unique'}" data-cnode="${v.id}" ${v.junction?`data-junction="${v.junction}" aria-haspopup="dialog"`:''} data-routes="${bits}" style="--route:var(--cr${mainRoute})" transform="translate(${xy.x} ${xy.y})" aria-label="${caption}${v.junction&&!print?'，点击对比路线':''}" ${print?'':'role="button" tabindex="0"'}>
